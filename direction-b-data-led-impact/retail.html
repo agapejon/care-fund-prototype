@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>The Care Fund — Give to a verified Kenyan CBO. See exactly what your money did.</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="../shared/partner-data.js"></script>
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; background: #ffffff; color: #0F172A; }
+    .mono { font-family: 'JetBrains Mono', monospace; }
+    .tc-blue { color: #1D4ED8; }
+    .bg-tc-blue { background: #1D4ED8; }
+    .bg-tc-blue-hover:hover { background: #1E40AF; }
+    .bg-tc-grid { background-color: #F8FAFC; background-image: linear-gradient(#E2E8F0 1px, transparent 1px), linear-gradient(90deg, #E2E8F0 1px, transparent 1px); background-size: 24px 24px; }
+    .photo-frame { position: relative; overflow: hidden; background: #0F172A; border-radius: 0.5rem; }
+    .photo-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .card-photo img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s; }
+    .card-photo:hover img { transform: scale(1.04); }
+  </style>
+</head>
+<body>
+
+<!-- Nav -->
+<nav class="border-b border-slate-200">
+  <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+    <div class="flex items-baseline gap-3">
+      <div class="flex items-center gap-2">
+        <div class="w-7 h-7 bg-tc-blue rounded"></div>
+        <span class="font-bold text-lg">The Care Fund</span>
+      </div>
+      <span class="mono text-xs text-slate-400">thecare.fund</span>
+    </div>
+    <div class="text-sm flex items-center gap-6">
+      <a href="#partners" class="hover:text-tc-blue">Partners</a>
+      <a href="#assurance" class="hover:text-tc-blue">How we verify</a>
+      <a href="#receipts" class="hover:text-tc-blue">Transparency</a>
+      <a href="institutional.html" class="text-slate-500 hover:text-slate-900">For funders →</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="border-b border-slate-200 bg-tc-grid">
+  <div class="max-w-6xl mx-auto px-6 py-20 grid grid-cols-1 md:grid-cols-12 gap-10">
+    <div class="md:col-span-7 order-2 md:order-1">
+      <div class="inline-flex items-center gap-2 bg-white border border-slate-200 rounded-full px-3 py-1 text-xs font-medium text-slate-700 mb-6">
+        <span class="w-2 h-2 rounded-full bg-emerald-500"></span> 7 verified partners · audited monthly
+      </div>
+      <h1 class="text-5xl md:text-6xl font-bold leading-[1.05] tracking-tight mb-6">
+        Give to a Kenyan CBO. <span class="text-slate-500">See exactly what your money did.</span>
+      </h1>
+      <p class="text-lg text-slate-700 mb-8 max-w-2xl leading-relaxed">
+        Every partner on this site is independently safeguarded, M&amp;E-verified, and capacity-built by Weza.
+        Every donation produces a transparency receipt 30 days later — with a photo, a number, and a name.
+      </p>
+      <div class="flex flex-wrap items-center gap-3 mb-8">
+        <a href="#partners" class="inline-flex items-center bg-tc-blue bg-tc-blue-hover text-white font-semibold rounded-md px-6 py-3 transition">
+          Browse verified partners
+        </a>
+        <a href="#assurance" class="text-slate-700 font-medium hover:text-tc-blue">How verification works →</a>
+      </div>
+    </div>
+    <div class="md:col-span-5 order-1 md:order-2 space-y-4">
+      <div class="photo-frame aspect-[4/3]">
+        <img src="../shared/photos/workshop-care-pool.jpg" alt="Weza-facilitated capacity-building workshop with partner CBO teams" />
+      </div>
+      <div class="bg-white border border-slate-200 rounded-lg p-6 shadow-sm">
+        <div class="text-xs uppercase tracking-widest text-slate-500 mb-4 font-semibold">This month, across the portfolio</div>
+        <div class="space-y-5">
+          <div>
+            <div class="flex items-baseline justify-between">
+              <div class="mono text-3xl font-semibold">2,987</div>
+              <div class="text-xs text-emerald-600 mono">+12% MoM</div>
+            </div>
+            <div class="text-sm text-slate-600">people supported across 7 counties</div>
+          </div>
+          <div>
+            <div class="flex items-baseline justify-between">
+              <div class="mono text-3xl font-semibold">38</div>
+              <div class="text-xs text-emerald-600 mono">+5 vs Apr</div>
+            </div>
+            <div class="text-sm text-slate-600">children kept out of institutional care</div>
+          </div>
+          <div>
+            <div class="flex items-baseline justify-between">
+              <div class="mono text-3xl font-semibold">87%</div>
+              <div class="text-xs text-slate-500 mono">target: 95%</div>
+            </div>
+            <div class="text-sm text-slate-600">portfolio safeguarding compliance</div>
+          </div>
+          <div class="pt-4 border-t border-slate-100">
+            <div class="text-xs text-slate-500">Last updated: <span class="mono">2026-05-30 09:14 EAT</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- PARTNER CARDS (data-first) -->
+<section id="partners" class="max-w-6xl mx-auto px-6 py-20">
+  <div class="flex items-baseline justify-between mb-10">
+    <h2 class="text-3xl font-bold">Pick a partner.</h2>
+    <div class="flex items-center gap-4 text-sm">
+      <span class="text-slate-500">Sort by:</span>
+      <button class="font-semibold text-tc-blue">Impact-per-shilling</button>
+      <button class="text-slate-600 hover:text-slate-900">Most needed</button>
+      <button class="text-slate-600 hover:text-slate-900">Closest to me</button>
+    </div>
+  </div>
+  <div id="partner-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+</section>
+
+<!-- HOW WE VERIFY -->
+<section id="assurance" class="bg-slate-900 text-white py-20">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="mb-12">
+      <div class="text-xs uppercase tracking-widest text-slate-400 mb-3 font-semibold">How verification works</div>
+      <h2 class="text-4xl font-bold leading-tight">Every partner. Every quarter. Three independent checks.</h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-slate-800 border border-slate-700 rounded-lg p-6">
+        <div class="mono text-xs text-tc-blue font-semibold mb-3">CHECK 01 · CAPACITY</div>
+        <h3 class="text-xl font-semibold mb-3">Capacity-build status</h3>
+        <p class="text-slate-300 text-sm mb-5 leading-relaxed">
+          Each partner is in one of four phases. We publish their phase, their entry date, and what they're working on this quarter.
+        </p>
+        <div class="mono text-xs text-slate-400 space-y-1">
+          <div>Phase 1 — Learning &amp; Decision Making</div>
+          <div>Phase 2 — Preparing for Transition</div>
+          <div>Phase 3 — Implementing Transition</div>
+          <div class="text-emerald-400">Graduated — Safe Closure</div>
+        </div>
+      </div>
+      <div class="bg-slate-800 border border-slate-700 rounded-lg p-6">
+        <div class="mono text-xs text-tc-blue font-semibold mb-3">CHECK 02 · SAFEGUARDING</div>
+        <h3 class="text-xl font-semibold mb-3">Independent audit</h3>
+        <p class="text-slate-300 text-sm mb-5 leading-relaxed">
+          External assessor audits every partner annually. We publish the audit date. If it's expired or failed, the badge turns red.
+        </p>
+        <div class="space-y-2">
+          <div class="flex items-center justify-between text-sm border-b border-slate-700 pb-2">
+            <span class="text-slate-300">Wezesha CBO</span>
+            <span class="mono text-xs text-emerald-400">2026-03 ✓</span>
+          </div>
+          <div class="flex items-center justify-between text-sm border-b border-slate-700 pb-2">
+            <span class="text-slate-300">MCK Mombasa</span>
+            <span class="mono text-xs text-emerald-400">2026-02 ✓</span>
+          </div>
+          <div class="flex items-center justify-between text-sm">
+            <span class="text-slate-300">VCE Kenya</span>
+            <span class="mono text-xs text-amber-400">in dev</span>
+          </div>
+        </div>
+      </div>
+      <div class="bg-slate-800 border border-slate-700 rounded-lg p-6">
+        <div class="mono text-xs text-tc-blue font-semibold mb-3">CHECK 03 · OUTCOMES</div>
+        <h3 class="text-xl font-semibold mb-3">M&amp;E pipeline</h3>
+        <p class="text-slate-300 text-sm mb-5 leading-relaxed">
+          Quarterly outcome data flows from each CBO into Weza's M&amp;E system. Owned by a named lead. Not self-graded.
+        </p>
+        <div class="mono text-xs text-slate-400">
+          <div>Lead: <span class="text-white">Dr. Phoebe Ouma</span></div>
+          <div>Last sync: <span class="text-emerald-400">2026-05-28</span></div>
+          <div>Cadence: quarterly minimum</div>
+          <div>Real-time partners: 2 of 7</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRANSPARENCY RECEIPT -->
+<section id="receipts" class="max-w-3xl mx-auto px-6 py-20">
+  <div class="text-xs uppercase tracking-widest text-tc-blue mb-3 font-semibold">What you'll receive 30 days after you give</div>
+  <h2 class="text-3xl font-bold mb-8">Your transparency receipt.</h2>
+
+  <div class="border border-slate-200 rounded-lg overflow-hidden">
+    <div class="bg-slate-50 border-b border-slate-200 px-6 py-4 flex items-center justify-between">
+      <div>
+        <div class="text-xs uppercase tracking-widest text-slate-500 font-semibold">Receipt</div>
+        <div class="mono text-sm mt-1">TCF-2026-05-A87C42</div>
+      </div>
+      <div class="text-right">
+        <div class="text-xs uppercase tracking-widest text-slate-500 font-semibold">Generated</div>
+        <div class="mono text-sm mt-1">2026-05-30</div>
+      </div>
+    </div>
+    <div class="p-6">
+      <p class="text-slate-700 mb-5">Hi Amani — here's what your <span class="font-semibold">KES 1,000</span> did this month for <span class="font-semibold">Wezesha CBO</span>:</p>
+      <div class="bg-slate-50 rounded p-5 mb-5">
+        <div class="text-3xl font-semibold mb-1 mono">1 week</div>
+        <div class="text-sm text-slate-700">of family case management for the Otieno household, Nakuru West.</div>
+      </div>
+      <p class="text-slate-700 italic mb-5">"Mama Otieno is back to her seamstress work. The two younger kids are in school. We're stepping back next month." — Caroline Wangui, Wezesha CBO</p>
+      <div class="grid grid-cols-3 gap-3 text-center pt-5 border-t border-slate-100">
+        <div>
+          <div class="mono text-xl font-semibold">KES 950</div>
+          <div class="text-xs text-slate-500">to Wezesha</div>
+        </div>
+        <div>
+          <div class="mono text-xl font-semibold">KES 50</div>
+          <div class="text-xs text-slate-500">to assurance</div>
+        </div>
+        <div>
+          <div class="mono text-xl font-semibold">KES 0</div>
+          <div class="text-xs text-slate-500">to ads</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="text-sm text-slate-500 mt-5">
+    This is the actual template. One photo, one quote, one number. Sent SMS or email, your choice. Replying STOP pauses.
+  </p>
+</section>
+
+<!-- DONATE -->
+<section id="donate" class="bg-slate-50 border-y border-slate-200 py-20">
+  <div class="max-w-2xl mx-auto px-6">
+    <div class="bg-white rounded-lg border border-slate-200 p-8 shadow-sm">
+      <div class="flex items-baseline justify-between mb-4">
+        <h3 class="text-2xl font-bold">Back Wezesha CBO</h3>
+        <div class="mono text-xs text-slate-500">Nakuru · Phase 1</div>
+      </div>
+      <p class="text-sm text-slate-600 mb-6">Caroline Wangui's team has 412 people in care. Monthly need: KES 85,000.</p>
+
+      <div class="grid grid-cols-4 gap-2 mb-5">
+        <button class="border border-slate-300 rounded-md py-3 text-sm font-medium hover:border-slate-900">KES 500</button>
+        <button class="bg-tc-blue text-white rounded-md py-3 text-sm font-semibold">KES 1,000</button>
+        <button class="border border-slate-300 rounded-md py-3 text-sm font-medium hover:border-slate-900">KES 2,500</button>
+        <button class="border border-slate-300 rounded-md py-3 text-sm font-medium hover:border-slate-900">Custom</button>
+      </div>
+
+      <div class="mono text-xs text-slate-500 mb-6 border-l-2 border-tc-blue pl-3">
+        KES 1,000/mo × 12 = KES 12,000 = 1.2% of Wezesha's annual budget = ≈ 12 weeks of one case
+      </div>
+
+      <label class="block text-xs uppercase tracking-widest text-slate-500 mb-2 font-semibold">Mpesa number</label>
+      <div class="flex gap-2 mb-6">
+        <div class="bg-slate-100 rounded-md px-3 py-3 text-slate-600 text-sm border border-slate-200 mono">+254</div>
+        <input class="flex-1 border border-slate-300 rounded-md px-4 py-3 text-slate-800 mono" placeholder="7XX XXX XXX" />
+      </div>
+
+      <button class="w-full bg-slate-900 hover:bg-black text-white font-semibold rounded-md py-4 transition">
+        Send Mpesa STK push
+      </button>
+
+      <div class="mt-4 text-xs text-slate-500 mono">
+        Check your phone → enter Mpesa PIN → done. Receipt in 30 days.
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-white border-t border-slate-200 py-10">
+  <div class="max-w-6xl mx-auto px-6 flex flex-wrap items-center justify-between gap-4 text-sm">
+    <div class="flex items-center gap-3">
+      <div class="w-6 h-6 bg-tc-blue rounded"></div>
+      <span class="font-bold">The Care Fund</span>
+      <span class="mono text-xs text-slate-400">thecare.fund</span>
+    </div>
+    <div class="flex gap-6 text-slate-600">
+      <a href="institutional.html" class="hover:text-slate-900">For funders</a>
+      <a href="#" class="hover:text-slate-900">About Weza</a>
+      <a href="#" class="hover:text-slate-900">Public ledger</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const grid = document.getElementById('partner-grid');
+  const partners = window.PARTNER_DATA.partners
+    .filter(p => p.weza_phase !== 'Peer Partner' && p.display_as !== 'graduated_proof_point')
+    .slice(0, 6);
+  grid.innerHTML = partners.map(p => `
+    <article class="border border-slate-200 rounded-lg overflow-hidden hover:border-tc-blue transition group bg-white">
+      <div class="card-photo aspect-[16/9] bg-slate-100 relative">
+        <img src="../shared/${p.image}" alt="Scene from ${p.name} program area" loading="lazy" />
+        <span class="absolute top-3 right-3 mono text-xs px-2 py-1 rounded backdrop-blur ${p.safeguarding_status.startsWith('Compliant') ? 'bg-emerald-50/90 text-emerald-700' : 'bg-amber-50/90 text-amber-700'}">${p.safeguarding_status.startsWith('Compliant') ? 'verified' : 'in dev'}</span>
+      </div>
+      <div class="p-5">
+      <div class="mb-3">
+        <div class="font-semibold text-base leading-tight mb-1">${p.name}</div>
+        <div class="mono text-xs text-slate-500">${p.county} · ${p.region}</div>
+      </div>
+      <div class="border-t border-slate-100 pt-4 grid grid-cols-2 gap-3 mb-4">
+        <div>
+          <div class="mono text-xl font-semibold">${p.impact_metric.value}</div>
+          <div class="text-xs text-slate-500 leading-tight">${p.impact_metric.label}</div>
+        </div>
+        <div>
+          <div class="mono text-xl font-semibold">KES ${(p.monthly_ask_kes/1000).toFixed(0)}K</div>
+          <div class="text-xs text-slate-500 leading-tight">monthly need</div>
+        </div>
+      </div>
+      <div class="text-xs text-slate-600 leading-relaxed mb-4 line-clamp-2">${p.story_hook}</div>
+      <a href="#donate" class="block text-center bg-slate-900 text-white text-sm font-semibold rounded-md py-2.5 group-hover:bg-tc-blue transition">Back this partner</a>
+      </div>
+    </article>
+  `).join('');
+</script>
+
+</body>
+</html>

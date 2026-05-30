@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>The Care Fund — prototype gallery</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .serif { font-family: 'Fraunces', Georgia, serif; }
+    .mono { font-family: 'JetBrains Mono', monospace; }
+  </style>
+</head>
+<body class="bg-stone-50 text-stone-900">
+
+<header class="max-w-6xl mx-auto px-6 pt-12 pb-8">
+  <div class="text-xs uppercase tracking-widest text-stone-500 mb-3">The Care Fund · <span class="mono">thecare.fund</span> · prototype gallery</div>
+  <h1 class="serif text-5xl font-semibold leading-tight mb-4">Three directions, two audiences, six prototypes.</h1>
+  <p class="text-lg text-stone-700 max-w-3xl">
+    Static HTML mockups for rapid evaluation. Each design direction is rendered twice —
+    once for <strong>Amani</strong>, our Kenyan retail donor persona, and once for <strong>Eleanor</strong>,
+    our institutional funder persona. See <code class="text-sm bg-stone-200 px-1 rounded">docs/design-thinking/04-evaluation-rubric.md</code> for the scoring framework.
+  </p>
+</header>
+
+<main class="max-w-6xl mx-auto px-6 pb-24">
+
+  <!-- Feature Gallery entry point -->
+  <section class="mb-12">
+    <a href="feature-gallery.html" class="block bg-stone-900 text-white rounded p-7 hover:bg-stone-800 transition group">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+        <div class="md:col-span-8">
+          <div class="text-xs uppercase tracking-widest text-stone-400 mb-2">🗳️ New · Decide what to build, not just what it looks like</div>
+          <h2 class="serif text-3xl font-semibold leading-tight mb-3">Vote on individual features →</h2>
+          <p class="text-stone-300 max-w-2xl leading-relaxed">
+            95 discrete feature decisions, each with a working mini-demo — every UI pattern from the six prototypes, plus features pulled from the competitive
+            analysis (M-Changa, GiveDirectly, GlobalGiving, OneKitty) and cross-pollinated from fintech, gaming, social,
+            and content platforms. Multi-voter ballots (Love · Like · Maybe · Cut), theme toggles (A · B · C), and JSON export
+            so distributed reviewers can converge to one tally.
+          </p>
+        </div>
+        <div class="md:col-span-4">
+          <div class="text-right">
+            <div class="serif text-6xl font-semibold leading-none">95</div>
+            <div class="text-sm text-stone-400 mt-1">interactive demos to evaluate</div>
+            <div class="mt-4 inline-flex items-center gap-2 bg-stone-800 group-hover:bg-stone-700 px-4 py-2 rounded text-sm font-semibold transition">Open the gallery →</div>
+          </div>
+        </div>
+      </div>
+    </a>
+    <div class="text-xs text-stone-500 mt-3 px-2">
+      See <code class="bg-stone-200 px-1 rounded">docs/specs/06-feature-gallery.md</code> for the voting model · <code class="bg-stone-200 px-1 rounded">docs/specs/05-competitive-analysis.md</code> for where novel features come from
+    </div>
+  </section>
+
+  <!-- Direction A -->
+  <section class="mb-12">
+    <div class="flex items-baseline justify-between border-b border-stone-300 pb-3 mb-6">
+      <h2 class="serif text-3xl font-semibold">Direction A — Warm Storytelling</h2>
+      <span class="text-sm text-stone-500">editorial · partner-as-protagonist · feature-journalism tone</span>
+    </div>
+    <p class="text-stone-700 mb-6 max-w-3xl">
+      Editorial typography, full-bleed portraiture, deeply specific stories. Reads like a New York Times Magazine feature.
+      Bet: the wedge is <em>narrative authority</em> — the partner is the protagonist, not the donor.
+    </p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <a href="direction-a-warm-storytelling/retail.html" class="block bg-white border border-stone-200 hover:border-stone-900 rounded p-5 transition">
+        <div class="text-xs uppercase tracking-widest text-stone-500 mb-2">Retail · Amani</div>
+        <div class="serif text-xl font-semibold mb-1">Warm Storytelling for Kenyan donors</div>
+        <div class="text-sm text-stone-600">Mpesa-first checkout, leader-portrait hero, one-partner-at-a-time</div>
+      </a>
+      <a href="direction-a-warm-storytelling/institutional.html" class="block bg-white border border-stone-200 hover:border-stone-900 rounded p-5 transition">
+        <div class="text-xs uppercase tracking-widest text-stone-500 mb-2">Institutional · Eleanor</div>
+        <div class="serif text-xl font-semibold mb-1">Warm Storytelling for funders</div>
+        <div class="text-sm text-stone-600">Long-form story essays with embedded assurance signals</div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Direction B -->
+  <section class="mb-12">
+    <div class="flex items-baseline justify-between border-b border-stone-300 pb-3 mb-6">
+      <h2 class="serif text-3xl font-semibold">Direction B — Data-Led Impact</h2>
+      <span class="text-sm text-stone-500">structured · evidence-first · fintech-clean</span>
+    </div>
+    <p class="text-stone-700 mb-6 max-w-3xl">
+      KPI tiles, charts, a Stripe-clean visual system. Bet: in a sector full of emotional pitches, leading with
+      <em>verifiable rigor</em> is the differentiator. Storytelling exists, but it's downstream of evidence.
+    </p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <a href="direction-b-data-led-impact/retail.html" class="block bg-white border border-stone-200 hover:border-stone-900 rounded p-5 transition">
+        <div class="text-xs uppercase tracking-widest text-stone-500 mb-2">Retail · Amani</div>
+        <div class="serif text-xl font-semibold mb-1">Data-Led Impact for Kenyan donors</div>
+        <div class="text-sm text-stone-600">Per-partner impact tiles, transparency receipts, Mpesa native</div>
+      </a>
+      <a href="direction-b-data-led-impact/institutional.html" class="block bg-white border border-stone-200 hover:border-stone-900 rounded p-5 transition">
+        <div class="text-xs uppercase tracking-widest text-stone-500 mb-2">Institutional · Eleanor</div>
+        <div class="serif text-xl font-semibold mb-1">Data-Led Impact for funders</div>
+        <div class="text-sm text-stone-600">Portfolio dashboard, graduation rate hero, downloadable diligence pack</div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Direction C -->
+  <section class="mb-12">
+    <div class="flex items-baseline justify-between border-b border-stone-300 pb-3 mb-6">
+      <h2 class="serif text-3xl font-semibold">Direction C — Marketplace</h2>
+      <span class="text-sm text-stone-500">browse-and-pick · vibrant · peer-to-peer feel</span>
+    </div>
+    <p class="text-stone-700 mb-6 max-w-3xl">
+      Card-grid discovery, Kickstarter / Etsy energy, filterable. Bet: the wedge is <em>choice</em> —
+      donors enjoy curating their own portfolio of CBOs, and that act of curation is itself the engagement.
+    </p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <a href="direction-c-marketplace/retail.html" class="block bg-white border border-stone-200 hover:border-stone-900 rounded p-5 transition">
+        <div class="text-xs uppercase tracking-widest text-stone-500 mb-2">Retail · Amani</div>
+        <div class="serif text-xl font-semibold mb-1">Marketplace for Kenyan donors</div>
+        <div class="text-sm text-stone-600">Filter by county, sector, "newest partners," browse and back</div>
+      </a>
+      <a href="direction-c-marketplace/institutional.html" class="block bg-white border border-stone-200 hover:border-stone-900 rounded p-5 transition">
+        <div class="text-xs uppercase tracking-widest text-stone-500 mb-2">Institutional · Eleanor</div>
+        <div class="serif text-xl font-semibold mb-1">Marketplace for funders</div>
+        <div class="text-sm text-stone-600">Build-your-own-portfolio interface, sliders, live aggregate KPIs</div>
+      </a>
+    </div>
+  </section>
+
+  <section class="mt-16 pt-8 border-t border-stone-300">
+    <h3 class="text-lg font-semibold mb-3">How to evaluate</h3>
+    <ol class="list-decimal pl-6 text-stone-700 space-y-2 max-w-3xl">
+      <li>Open all six in tabs. Spend ≤90s on each retail prototype, ≤3min on each institutional.</li>
+      <li>Score each independently with the 10-row rubric in <code class="text-sm bg-stone-200 px-1 rounded">04-evaluation-rubric.md</code>.</li>
+      <li>Bring scores to a 60-minute working session. High-variance rows are the conversation.</li>
+      <li>Pick the direction with the highest floor + the most distinctive ceiling. Graft useful elements from non-winning directions into the chosen one.</li>
+    </ol>
+  </section>
+
+</main>
+
+<footer class="max-w-6xl mx-auto px-6 py-8 border-t border-stone-300 text-sm text-stone-500">
+  Prototype workspace. Not for public distribution. Partner names from <code>data-bigquery-wezadev</code>; donor-facing copy is illustrative.
+</footer>
+
+</body>
+</html>

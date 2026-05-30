@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>The Care Fund — Back a Kenyan organization Weza has vouched for</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,800&display=swap" rel="stylesheet" />
+  <script src="../shared/partner-data.js"></script>
+  <style>
+    :root {
+      --cream: #FBF7F1;
+      --terracotta: #A14535;
+      --terracotta-deep: #7A2E22;
+      --forest: #2D3A2E;
+      --sand: #E8DFCF;
+    }
+    body { font-family: 'Inter', system-ui, sans-serif; background: var(--cream); color: var(--forest); }
+    .serif { font-family: 'Fraunces', Georgia, serif; }
+    .tc-terracotta { color: var(--terracotta); }
+    .bg-tc-terracotta { background: var(--terracotta); }
+    .bg-tc-terracotta-deep { background: var(--terracotta-deep); }
+    .bg-tc-forest { background: var(--forest); }
+    .bg-tc-sand { background: var(--sand); }
+    .border-tc-forest { border-color: var(--forest); }
+    .text-tc-forest { color: var(--forest); }
+    .portrait-placeholder {
+      background: linear-gradient(135deg, #C9A78C 0%, #8E6B4F 60%, #5C3A24 100%);
+      position: relative;
+    }
+    .photo-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .photo-frame { position: relative; overflow: hidden; background: #2D3A2E; }
+    .photo-frame::after {
+      content: ''; position: absolute; inset: 0; pointer-events: none;
+      background: linear-gradient(180deg, rgba(45,58,46,0) 60%, rgba(45,58,46,0.25) 100%);
+    }
+    .grain { background-image: radial-gradient(rgba(45,58,46,0.06) 1px, transparent 1px); background-size: 3px 3px; }
+  </style>
+</head>
+<body>
+
+<!-- Nav -->
+<nav class="border-b border-stone-300/60 bg-cream/80 backdrop-blur sticky top-0 z-30">
+  <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+    <div class="flex items-baseline gap-2">
+      <span class="serif text-xl font-semibold">The Care Fund</span>
+      <span class="text-xs text-stone-500 hidden md:inline">· thecare.fund</span>
+    </div>
+    <div class="text-sm flex items-center gap-6">
+      <a href="#partners" class="hover:underline">Partners</a>
+      <a href="#how-we-choose" class="hover:underline">How we choose</a>
+      <a href="institutional.html" class="text-stone-500 hover:text-stone-900">For funders →</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="relative overflow-hidden">
+  <div class="max-w-6xl mx-auto px-6 pt-16 pb-12 grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+    <div class="md:col-span-7">
+      <div class="text-xs uppercase tracking-[0.2em] tc-terracotta mb-5">Wezesha CBO · Nakuru · backed by 247 Kenyan donors</div>
+      <h1 class="serif text-5xl md:text-6xl font-semibold leading-[1.05] mb-6">
+        "We don't rescue families.<br/>We walk with them until they don't need us anymore."
+      </h1>
+      <p class="text-lg text-stone-700 mb-3 max-w-xl">
+        Caroline Wangui runs a women-led safety net in Nakuru. Weza has walked with her team
+        through three years of capacity building, safeguarding training, and impact reporting.
+      </p>
+      <p class="text-lg text-stone-700 mb-8 max-w-xl">
+        Now she'd like you to walk with her too.
+      </p>
+      <div class="flex flex-wrap items-center gap-3">
+        <a href="#donate" class="inline-block bg-tc-terracotta hover:bg-tc-terracotta-deep text-white font-semibold rounded-full px-7 py-3.5 transition">
+          Back Wezesha monthly →
+        </a>
+        <a href="#partners" class="inline-block text-tc-forest font-medium px-4 py-3.5 hover:underline">
+          See all 7 partners
+        </a>
+      </div>
+      <div class="mt-8 flex items-center gap-4 text-sm text-stone-600">
+        <span class="inline-flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-emerald-600"></span> Mpesa, 30 seconds
+        </span>
+        <span class="text-stone-300">·</span>
+        <span>Pause anytime by SMS</span>
+        <span class="text-stone-300">·</span>
+        <span>Photo update in 4 weeks</span>
+      </div>
+    </div>
+    <div class="md:col-span-5">
+      <div class="photo-frame aspect-[3/4] rounded-sm shadow-xl">
+        <img src="../shared/photos/leader-women-under-tree.jpg" alt="Two women in conversation under a tree at a rural CBO site in Kenya" />
+      </div>
+      <div class="text-xs text-stone-500 mt-3 italic">Field meeting — Wezesha CBO program area, Nakuru.</div>
+    </div>
+  </div>
+</header>
+
+<!-- IMPACT QUOTE STRIP -->
+<section class="border-y border-stone-300/60 bg-tc-sand grain">
+  <div class="max-w-6xl mx-auto px-6 py-10 grid grid-cols-1 md:grid-cols-3 gap-8">
+    <div>
+      <div class="serif text-4xl font-semibold mb-1">38</div>
+      <div class="text-sm text-stone-600">children kept out of institutional care, Jan–May 2026</div>
+    </div>
+    <div>
+      <div class="serif text-4xl font-semibold mb-1">412</div>
+      <div class="text-sm text-stone-600">people in Wezesha's care this year</div>
+    </div>
+    <div>
+      <div class="serif text-4xl font-semibold mb-1">KES 85K</div>
+      <div class="text-sm text-stone-600">what Wezesha needs each month to keep going</div>
+    </div>
+  </div>
+</section>
+
+<!-- PARTNERS -->
+<section id="partners" class="max-w-6xl mx-auto px-6 py-20">
+  <div class="flex items-baseline justify-between mb-10">
+    <h2 class="serif text-4xl font-semibold">Other organizations you can back</h2>
+    <span class="text-sm text-stone-500">7 partners · 7 counties</span>
+  </div>
+  <div id="partner-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+</section>
+
+<!-- HOW WE CHOOSE -->
+<section id="how-we-choose" class="bg-tc-forest text-cream py-20" style="color: var(--cream);">
+  <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-12 gap-10">
+    <div class="md:col-span-4">
+      <div class="text-xs uppercase tracking-[0.2em] mb-4" style="color: #D4B8A0;">How we choose</div>
+      <h2 class="serif text-4xl font-semibold leading-tight">Every organization here has been walked with — not just listed.</h2>
+    </div>
+    <div class="md:col-span-8 space-y-8">
+      <div>
+        <div class="serif text-2xl mb-2">1. We build their capacity first.</div>
+        <p class="text-stone-200">Weza works with each CBO through a phased program: learning, preparing to transition, implementing, and (when it's right) graduating. Funding follows competence.</p>
+      </div>
+      <div>
+        <div class="serif text-2xl mb-2">2. We verify their safeguarding.</div>
+        <p class="text-stone-200">Every partner has a trained safeguarding lead and a documented audit. We publish the audit date. If it's expired, you'll see that.</p>
+      </div>
+      <div>
+        <div class="serif text-2xl mb-2">3. We measure what actually changes.</div>
+        <p class="text-stone-200">Each partner reports outcomes — children reunified with family, girls staying in school, families lifted out of crisis — to Weza's M&amp;E pipeline. You see real numbers, not promises.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GRADUATION MOMENT -->
+<section class="max-w-6xl mx-auto px-6 py-20">
+  <div class="grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
+    <div class="md:col-span-5">
+      <div class="photo-frame aspect-[4/5] rounded-sm">
+        <img src="../shared/photos/cohort-outdoor-graduation.jpg" alt="A cohort of CBO leaders outside a building after a capacity-building session" />
+      </div>
+    </div>
+    <div class="md:col-span-7">
+      <div class="text-xs uppercase tracking-[0.2em] tc-terracotta mb-4">A partner who graduated</div>
+      <h2 class="serif text-4xl font-semibold leading-tight mb-5">"Closure is not failure. Closure is the proof that it worked."</h2>
+      <p class="text-stone-700 mb-3 text-lg">
+        Beth Kagwiria spent fourteen years running Mercy Heart in Meru. In 2025, the residential
+        home closed, every child went home to family, and the team now mentors other CBOs through the same journey.
+      </p>
+      <p class="text-stone-700 mb-6 text-lg">
+        We are funding the next Mercy Heart. That's the point.
+      </p>
+      <a href="#" class="serif italic text-tc-terracotta hover:underline">Read Mercy Heart's full story →</a>
+    </div>
+  </div>
+</section>
+
+<!-- DONATE PANEL (inline preview) -->
+<section id="donate" class="bg-tc-sand py-20">
+  <div class="max-w-2xl mx-auto px-6">
+    <div class="bg-white rounded-sm shadow-xl p-8 md:p-10">
+      <div class="text-xs uppercase tracking-[0.2em] tc-terracotta mb-2">Back Wezesha CBO</div>
+      <h3 class="serif text-3xl font-semibold mb-2">Pick what you can give each month.</h3>
+      <p class="text-stone-600 mb-7 text-sm">You can pause or stop anytime by replying STOP to our SMS. No password needed.</p>
+
+      <div class="grid grid-cols-4 gap-2 mb-6">
+        <button class="border border-stone-300 rounded-sm py-3 text-sm font-medium hover:border-stone-900">KES 500</button>
+        <button class="border-2 border-tc-forest rounded-sm py-3 text-sm font-semibold bg-tc-forest text-white">KES 1,000</button>
+        <button class="border border-stone-300 rounded-sm py-3 text-sm font-medium hover:border-stone-900">KES 2,500</button>
+        <button class="border border-stone-300 rounded-sm py-3 text-sm font-medium hover:border-stone-900">Custom</button>
+      </div>
+
+      <div class="text-sm text-stone-600 italic mb-6">
+        KES 1,000 per month → roughly one week of family case management for a vulnerable household.
+      </div>
+
+      <label class="block text-xs uppercase tracking-widest text-stone-500 mb-2">Mpesa number</label>
+      <div class="flex gap-2 mb-6">
+        <div class="bg-stone-100 rounded-sm px-3 py-3 text-stone-600 text-sm border border-stone-200">+254</div>
+        <input class="flex-1 border border-stone-300 rounded-sm px-4 py-3 text-stone-800" placeholder="7XX XXX XXX" />
+      </div>
+
+      <button class="w-full bg-tc-terracotta hover:bg-tc-terracotta-deep text-white font-semibold rounded-full py-4 transition">
+        Send Mpesa request →
+      </button>
+
+      <div class="mt-5 text-xs text-stone-500 leading-relaxed">
+        We'll send an Mpesa STK push to your phone. Enter your Mpesa PIN to confirm.
+        Asante kwa kuingia — Caroline will know your name in a few days.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="max-w-3xl mx-auto px-6 py-20">
+  <h2 class="serif text-3xl font-semibold mb-8">Questions Kenyans usually ask us</h2>
+  <details class="border-b border-stone-300 py-5 group">
+    <summary class="cursor-pointer font-medium text-lg flex justify-between items-center">Is this another foreign-led NGO thing? <span class="text-stone-400 group-open:rotate-45 transition">+</span></summary>
+    <p class="mt-3 text-stone-700">No. Every organization on this site is Kenyan-registered, Kenyan-led, and based in the community it serves. Weza, the organization that curates and supports them, is also Kenyan.</p>
+  </details>
+  <details class="border-b border-stone-300 py-5 group">
+    <summary class="cursor-pointer font-medium text-lg flex justify-between items-center">Where does my money actually go? <span class="text-stone-400 group-open:rotate-45 transition">+</span></summary>
+    <p class="mt-3 text-stone-700">95% goes directly to the partner organization you chose. 5% covers Weza's M&amp;E, safeguarding, and the platform itself. We publish a quarterly accounting; no Land Cruisers.</p>
+  </details>
+  <details class="border-b border-stone-300 py-5 group">
+    <summary class="cursor-pointer font-medium text-lg flex justify-between items-center">Can I pause my monthly gift? <span class="text-stone-400 group-open:rotate-45 transition">+</span></summary>
+    <p class="mt-3 text-stone-700">Yes, instantly, by SMS — text STOP to the number we send updates from. No portal login, no email tickets. Reply RESUME to restart.</p>
+  </details>
+  <details class="border-b border-stone-300 py-5 group">
+    <summary class="cursor-pointer font-medium text-lg flex justify-between items-center">Will I get a tax receipt? <span class="text-stone-400 group-open:rotate-45 transition">+</span></summary>
+    <p class="mt-3 text-stone-700">Yes — your monthly Mpesa receipt is automatic; we issue a KRA-compatible annual tax statement on request. For UK Gift Aid or US 501(c)(3) treatment, see the institutional page.</p>
+  </details>
+</section>
+
+<footer class="bg-tc-forest text-cream py-10" style="color: var(--cream);">
+  <div class="max-w-6xl mx-auto px-6 flex flex-wrap items-center justify-between gap-4 text-sm">
+    <div>
+      <div class="serif text-xl font-semibold mb-1">The Care Fund</div>
+      <div class="text-stone-300">A Weza initiative · thecare.fund</div>
+    </div>
+    <div class="flex gap-6 text-stone-300">
+      <a href="institutional.html" class="hover:text-white">For funders</a>
+      <a href="#" class="hover:text-white">About Weza</a>
+      <a href="#" class="hover:text-white">Safeguarding</a>
+      <a href="#" class="hover:text-white">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const grid = document.getElementById('partner-grid');
+  const others = window.PARTNER_DATA.partners
+    .filter(p => p.id !== 'wezesha-cbo' && p.display_as !== 'graduated_proof_point' && p.weza_phase !== 'Peer Partner')
+    .slice(0, 4);
+  grid.innerHTML = others.map(p => `
+    <article class="bg-white border border-stone-200 rounded-sm overflow-hidden hover:shadow-lg transition">
+      <div class="photo-frame aspect-[16/9]">
+        <img src="../shared/${p.image}" alt="Scene from ${p.name} program area in ${p.county}, Kenya" loading="lazy" />
+      </div>
+      <div class="p-6">
+        <div class="text-xs uppercase tracking-widest tc-terracotta mb-2">${p.county} · ${p.region}</div>
+        <h3 class="serif text-2xl font-semibold mb-2 leading-tight">${p.name}</h3>
+        <p class="text-stone-700 italic mb-4 serif">"${p.leader.quote}"</p>
+        <p class="text-sm text-stone-500 mb-5">— ${p.leader.name}, ${p.leader.role}</p>
+        <div class="flex items-center justify-between border-t border-stone-200 pt-4">
+          <div class="text-sm text-stone-600">
+            <span class="font-semibold text-stone-900">KES ${p.monthly_ask_kes.toLocaleString()}</span> / month needed
+          </div>
+          <a href="#" class="text-sm font-semibold tc-terracotta hover:underline">Back this →</a>
+        </div>
+      </div>
+    </article>
+  `).join('');
+</script>
+
+</body>
+</html>

@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>The Care Fund — Portfolio dashboard for institutional donors</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="../shared/partner-data.js"></script>
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; background: #ffffff; color: #0F172A; }
+    .mono { font-family: 'JetBrains Mono', monospace; }
+    .tc-blue { color: #1D4ED8; }
+    .bg-tc-blue { background: #1D4ED8; }
+    .bg-tc-blue-hover:hover { background: #1E40AF; }
+    .photo-frame { position: relative; overflow: hidden; background: #0F172A; border-radius: 0.5rem; }
+    .photo-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  </style>
+</head>
+<body>
+
+<nav class="border-b border-slate-200">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    <div class="flex items-baseline gap-3">
+      <div class="flex items-center gap-2">
+        <div class="w-7 h-7 bg-tc-blue rounded"></div>
+        <span class="font-bold text-lg">The Care Fund</span>
+      </div>
+      <span class="mono text-xs text-slate-400">thecare.fund/funders</span>
+    </div>
+    <div class="text-sm flex items-center gap-6">
+      <a href="#dashboard" class="hover:text-tc-blue">Portfolio</a>
+      <a href="#graduation" class="hover:text-tc-blue">Graduation</a>
+      <a href="#diligence" class="hover:text-tc-blue">Diligence</a>
+      <a href="#reporting" class="hover:text-tc-blue">Reporting</a>
+      <a href="retail.html" class="text-slate-500 hover:text-slate-900">For Kenyan donors →</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="border-b border-slate-200">
+  <div class="max-w-7xl mx-auto px-6 py-16">
+    <div class="text-xs uppercase tracking-widest text-tc-blue font-semibold mb-4">For family offices, DAFs, and foundations</div>
+    <h1 class="text-5xl md:text-6xl font-bold leading-[1.05] tracking-tight mb-6 max-w-4xl">
+      A portfolio of community-led Kenyan CBOs. <span class="text-slate-500">Curated, capacity-built, independently audited.</span>
+    </h1>
+    <p class="text-lg text-slate-700 mb-8 max-w-3xl leading-relaxed">
+      You allocate once — to a pooled fund or a specific grantee. We deliver verified outcomes,
+      principal-ready quarterly reporting, and (when it works) the closure of grant dependency.
+    </p>
+    <div class="flex flex-wrap items-center gap-3">
+      <a href="#diligence" class="bg-slate-900 hover:bg-black text-white font-semibold rounded-md px-6 py-3 transition">
+        Download diligence pack (38pp PDF)
+      </a>
+      <a href="#book" class="border border-slate-300 text-slate-900 font-semibold rounded-md px-6 py-3 hover:bg-slate-50 transition">
+        Book a 30-minute review
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- PORTFOLIO IN ACTION -->
+<section class="border-b border-slate-200">
+  <div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+    <div class="md:col-span-7">
+      <div class="photo-frame aspect-[16/9]">
+        <img src="../shared/photos/workshop-care-pool.jpg" alt="Weza Care Pool capacity-building session with partner CBOs" />
+      </div>
+    </div>
+    <div class="md:col-span-5">
+      <div class="mono text-xs text-tc-blue font-semibold mb-3">PORTFOLIO IN PROGRESS · Q1 2026</div>
+      <h3 class="text-2xl font-bold mb-3 leading-tight">A Care Pool design session.</h3>
+      <p class="text-slate-700 leading-relaxed mb-4">
+        Eight partner CBO leadership teams at a Weza-facilitated portfolio-level program design session.
+        These convenings happen quarterly and are how the M&amp;E framework you'll see below stays grounded.
+      </p>
+      <div class="mono text-xs text-slate-500">Nairobi · Q2 2024</div>
+    </div>
+  </div>
+</section>
+
+<!-- DASHBOARD HERO -->
+<section id="dashboard" class="bg-slate-50 border-b border-slate-200 py-16">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="flex items-baseline justify-between mb-8">
+      <h2 class="text-2xl font-bold">Portfolio dashboard <span class="text-slate-400 font-normal text-base mono">· live</span></h2>
+      <div class="text-xs mono text-slate-500">refreshed 2026-05-30 09:14 EAT</div>
+    </div>
+
+    <!-- KPI Tiles -->
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+      <div class="bg-white border border-slate-200 rounded-lg p-5">
+        <div class="text-xs uppercase tracking-widest text-slate-500 font-semibold mb-2">Active partners</div>
+        <div class="mono text-3xl font-semibold">7</div>
+        <div class="text-xs text-slate-600 mt-2">+ 1 graduated · + 1 peer</div>
+      </div>
+      <div class="bg-white border border-slate-200 rounded-lg p-5">
+        <div class="text-xs uppercase tracking-widest text-slate-500 font-semibold mb-2">2025 beneficiaries</div>
+        <div class="mono text-3xl font-semibold">2,987</div>
+        <div class="text-xs text-emerald-600 mono mt-2">+412 vs Q4 2025</div>
+      </div>
+      <div class="bg-white border border-slate-200 rounded-lg p-5">
+        <div class="text-xs uppercase tracking-widest text-slate-500 font-semibold mb-2">Annual budget</div>
+        <div class="mono text-3xl font-semibold">$156.8K</div>
+        <div class="text-xs text-slate-600 mt-2">across portfolio</div>
+      </div>
+      <div class="bg-white border border-slate-200 rounded-lg p-5">
+        <div class="text-xs uppercase tracking-widest text-slate-500 font-semibold mb-2">Safeguarding compliance</div>
+        <div class="mono text-3xl font-semibold">87<span class="text-xl text-slate-500">%</span></div>
+        <div class="text-xs text-amber-600 mono mt-2">target 95%</div>
+      </div>
+    </div>
+
+    <!-- The big-deal KPI -->
+    <div class="bg-slate-900 text-white rounded-lg p-8 grid grid-cols-1 md:grid-cols-3 gap-6 items-center mb-8">
+      <div class="md:col-span-2">
+        <div class="text-xs uppercase tracking-widest text-tc-blue font-semibold mb-3">Headline KPI — graduation rate</div>
+        <div class="text-4xl font-bold mb-3 leading-tight">12.5% of portfolio has graduated. <span class="text-slate-400">Target: 30% by 2033.</span></div>
+        <p class="text-slate-300 leading-relaxed">
+          We are the only intermediary in this space tracking and publishing graduation as a first-class metric.
+          Graduation = a CBO no longer needs grant funding. We treat it as the long-run success criterion.
+        </p>
+      </div>
+      <div class="md:col-span-1">
+        <!-- ASCII-ish bar chart in SVG -->
+        <svg viewBox="0 0 200 140" class="w-full">
+          <text x="0" y="14" fill="#94a3b8" font-family="JetBrains Mono" font-size="9">PHASE DISTRIBUTION (n=8)</text>
+          <rect x="0" y="30" width="50" height="18" fill="#60A5FA"></rect>
+          <text x="55" y="43" fill="#fff" font-family="JetBrains Mono" font-size="10">P1 · 3</text>
+          <rect x="0" y="55" width="33" height="18" fill="#3B82F6"></rect>
+          <text x="38" y="68" fill="#fff" font-family="JetBrains Mono" font-size="10">P2 · 2</text>
+          <rect x="0" y="80" width="33" height="18" fill="#1D4ED8"></rect>
+          <text x="38" y="93" fill="#fff" font-family="JetBrains Mono" font-size="10">P3 · 2</text>
+          <rect x="0" y="105" width="17" height="18" fill="#10B981"></rect>
+          <text x="22" y="118" fill="#10B981" font-family="JetBrains Mono" font-size="10">GRAD · 1</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Portfolio Composition -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <div class="bg-white border border-slate-200 rounded-lg p-5">
+        <div class="text-xs uppercase tracking-widest text-slate-500 font-semibold mb-4">Geographic spread</div>
+        <div class="space-y-2.5">
+          <div class="flex items-center gap-3">
+            <span class="mono text-xs text-slate-600 w-20">Nairobi</span>
+            <div class="flex-1 bg-slate-100 h-2 rounded"><div class="h-full bg-tc-blue rounded" style="width: 25%"></div></div>
+            <span class="mono text-xs">2</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="mono text-xs text-slate-600 w-20">Rift Valley</span>
+            <div class="flex-1 bg-slate-100 h-2 rounded"><div class="h-full bg-tc-blue rounded" style="width: 25%"></div></div>
+            <span class="mono text-xs">2</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="mono text-xs text-slate-600 w-20">Coast</span>
+            <div class="flex-1 bg-slate-100 h-2 rounded"><div class="h-full bg-tc-blue rounded" style="width: 12.5%"></div></div>
+            <span class="mono text-xs">1</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="mono text-xs text-slate-600 w-20">Eastern</span>
+            <div class="flex-1 bg-slate-100 h-2 rounded"><div class="h-full bg-tc-blue rounded" style="width: 12.5%"></div></div>
+            <span class="mono text-xs">1</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="mono text-xs text-slate-600 w-20">Western</span>
+            <div class="flex-1 bg-slate-100 h-2 rounded"><div class="h-full bg-tc-blue rounded" style="width: 12.5%"></div></div>
+            <span class="mono text-xs">1</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="mono text-xs text-slate-600 w-20">Central</span>
+            <div class="flex-1 bg-slate-100 h-2 rounded"><div class="h-full bg-tc-blue rounded" style="width: 12.5%"></div></div>
+            <span class="mono text-xs">1</span>
+          </div>
+        </div>
+      </div>
+      <div class="bg-white border border-slate-200 rounded-lg p-5">
+        <div class="text-xs uppercase tracking-widest text-slate-500 font-semibold mb-4">Sector spread</div>
+        <div class="space-y-2.5">
+          <div class="flex items-center gap-3">
+            <span class="mono text-xs text-slate-600 w-32">Child welfare</span>
+            <div class="flex-1 bg-slate-100 h-2 rounded"><div class="h-full bg-emerald-500 rounded" style="width: 70%"></div></div>
+            <span class="mono text-xs">5</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="mono text-xs text-slate-600 w-32">Education / ECD</span>
+            <div class="flex-1 bg-slate-100 h-2 rounded"><div class="h-full bg-emerald-500 rounded" style="width: 28%"></div></div>
+            <span class="mono text-xs">2</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="mono text-xs text-slate-600 w-32">Girls' rights</span>
+            <div class="flex-1 bg-slate-100 h-2 rounded"><div class="h-full bg-emerald-500 rounded" style="width: 14%"></div></div>
+            <span class="mono text-xs">1</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="mono text-xs text-slate-600 w-32">Sports for dev</span>
+            <div class="flex-1 bg-slate-100 h-2 rounded"><div class="h-full bg-emerald-500 rounded" style="width: 14%"></div></div>
+            <span class="mono text-xs">1</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="mono text-xs text-slate-600 w-32">Peer mentoring</span>
+            <div class="flex-1 bg-slate-100 h-2 rounded"><div class="h-full bg-emerald-500 rounded" style="width: 14%"></div></div>
+            <span class="mono text-xs">1</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PARTNER TABLE -->
+<section class="max-w-7xl mx-auto px-6 py-16">
+  <div class="flex items-baseline justify-between mb-6">
+    <h2 class="text-2xl font-bold">Current portfolio</h2>
+    <div class="flex items-center gap-3 text-sm">
+      <button class="font-semibold text-tc-blue border-b-2 border-tc-blue pb-0.5">All</button>
+      <button class="text-slate-500 hover:text-slate-900">By phase</button>
+      <button class="text-slate-500 hover:text-slate-900">By geography</button>
+    </div>
+  </div>
+  <div class="border border-slate-200 rounded-lg overflow-hidden">
+    <div class="grid grid-cols-12 gap-4 px-5 py-3 bg-slate-50 border-b border-slate-200 text-xs uppercase tracking-widest text-slate-500 font-semibold">
+      <div class="col-span-3">Partner</div>
+      <div class="col-span-2">Phase</div>
+      <div class="col-span-3">Headline outcome</div>
+      <div class="col-span-1">Safeguarding</div>
+      <div class="col-span-2 text-right">Annual budget</div>
+      <div class="col-span-1 text-right">Brief</div>
+    </div>
+    <div id="partner-table"></div>
+  </div>
+</section>
+
+<!-- PORTFOLIO PRODUCTS -->
+<section id="products" class="bg-slate-50 border-y border-slate-200 py-16">
+  <div class="max-w-7xl mx-auto px-6">
+    <h2 class="text-2xl font-bold mb-8">Pooled fund products</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <div class="bg-white border border-slate-200 rounded-lg p-6">
+        <div class="mono text-xs text-tc-blue font-semibold mb-2">TCF-CW · CHILD WELFARE</div>
+        <h3 class="text-xl font-bold mb-3">Child Welfare Portfolio</h3>
+        <div class="grid grid-cols-3 gap-3 my-5 text-center border-y border-slate-100 py-4">
+          <div><div class="mono text-xl font-semibold">5</div><div class="text-xs text-slate-500">partners</div></div>
+          <div><div class="mono text-xl font-semibold">2,478</div><div class="text-xs text-slate-500">2025 beneficiaries</div></div>
+          <div><div class="mono text-xl font-semibold">$112K</div><div class="text-xs text-slate-500">annual</div></div>
+        </div>
+        <p class="text-sm text-slate-700 mb-5 leading-relaxed">
+          Family-based child welfare across Nairobi, Coast, Eastern, Rift Valley. Targets 30% portfolio graduation by 2033.
+        </p>
+        <div class="flex items-center justify-between text-sm">
+          <span class="mono text-slate-500">Min: <span class="text-slate-900 font-semibold">$25,000</span></span>
+          <a href="#" class="text-tc-blue font-semibold hover:underline">Fund brief →</a>
+        </div>
+      </div>
+      <div class="bg-white border border-slate-200 rounded-lg p-6">
+        <div class="mono text-xs text-tc-blue font-semibold mb-2">TCF-AG · ADOLESCENT GIRLS</div>
+        <h3 class="text-xl font-bold mb-3">Adolescent Girls Fund</h3>
+        <div class="grid grid-cols-3 gap-3 my-5 text-center border-y border-slate-100 py-4">
+          <div><div class="mono text-xl font-semibold">3</div><div class="text-xs text-slate-500">partners</div></div>
+          <div><div class="mono text-xl font-semibold">395</div><div class="text-xs text-slate-500">2025 beneficiaries</div></div>
+          <div><div class="mono text-xl font-semibold">$45.9K</div><div class="text-xs text-slate-500">annual</div></div>
+        </div>
+        <p class="text-sm text-slate-700 mb-5 leading-relaxed">
+          Education retention, alternative rites of passage, livelihoods. Weighted to pastoralist + informal settlements.
+        </p>
+        <div class="flex items-center justify-between text-sm">
+          <span class="mono text-slate-500">Min: <span class="text-slate-900 font-semibold">$25,000</span></span>
+          <a href="#" class="text-tc-blue font-semibold hover:underline">Fund brief →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DILIGENCE + REPORTING -->
+<section id="diligence" class="max-w-7xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-2 gap-12">
+  <div>
+    <div class="mono text-xs text-tc-blue font-semibold mb-3">DILIGENCE</div>
+    <h2 class="text-3xl font-bold mb-4">Read before we talk.</h2>
+    <p class="text-slate-700 mb-6 leading-relaxed">
+      No email gate, no lead form. Pack includes fund structure, M&amp;E framework, safeguarding posture, audited financials, theory of change, historical case studies.
+    </p>
+    <ul class="text-sm text-slate-700 space-y-2 mb-6">
+      <li class="mono">→ 38pp PDF, 2.4 MB</li>
+      <li class="mono">→ Updated quarterly</li>
+      <li class="mono">→ Last revision: 2026-04-15</li>
+      <li class="mono">→ Auditor: Nguni &amp; Associates (CPA-K)</li>
+    </ul>
+    <a href="#" class="inline-block bg-slate-900 text-white font-semibold rounded-md px-6 py-3">Download diligence pack</a>
+  </div>
+  <div id="reporting">
+    <div class="mono text-xs text-tc-blue font-semibold mb-3">REPORTING</div>
+    <h2 class="text-3xl font-bold mb-4">Quarterly + annual. Built for your principal.</h2>
+    <p class="text-slate-700 mb-6 leading-relaxed">
+      Templated, branded, principal-ready. One-page executive summary at front, designed to be lifted into board memos.
+    </p>
+    <ul class="text-sm text-slate-700 space-y-2 mb-6">
+      <li class="mono">→ Quarterly: 8-12pp · KPI delta · 2 partner spotlights · risk log</li>
+      <li class="mono">→ Annual: 30-50pp · full M&amp;E · audited financials · case studies</li>
+      <li class="mono">→ Co-branding or white-label available</li>
+      <li class="mono">→ Sample Q1 2026 report: open access</li>
+    </ul>
+    <a href="#" class="inline-block border border-slate-300 text-slate-900 font-semibold rounded-md px-6 py-3 hover:bg-slate-50">Sample Q1 2026 report (PDF)</a>
+  </div>
+</section>
+
+<footer class="bg-white border-t border-slate-200 py-10">
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8 text-sm">
+    <div>
+      <div class="flex items-center gap-3 mb-2">
+        <div class="w-6 h-6 bg-tc-blue rounded"></div>
+        <span class="font-bold">The Care Fund</span>
+      </div>
+      <div class="text-slate-500 mono text-xs">thecare.fund · a Weza initiative</div>
+    </div>
+    <div class="text-slate-600">
+      <div class="font-semibold text-slate-900 mb-2">Portfolio team</div>
+      <div>Manager: <span class="text-slate-900 font-medium">Aisha Karanja</span></div>
+      <div>M&amp;E lead: <span class="text-slate-900 font-medium">Dr. Phoebe Ouma</span></div>
+      <div>Safeguarding: <span class="text-slate-900 font-medium">Charity Chesang</span></div>
+    </div>
+    <div class="text-slate-600 md:text-right">
+      <a href="retail.html" class="hover:text-slate-900 block">For Kenyan donors</a>
+      <a href="#" class="hover:text-slate-900 block">Annual report</a>
+      <a href="#" class="hover:text-slate-900 block">Public ledger</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const rows = window.PARTNER_DATA.partners
+    .filter(p => p.weza_phase !== 'Peer Partner')
+    .map(p => {
+      const grad = p.display_as === 'graduated_proof_point';
+      const sgOk = p.safeguarding_status.startsWith('Compliant');
+      return `
+        <div class="grid grid-cols-12 gap-4 px-5 py-4 border-b border-slate-200 items-center hover:bg-slate-50 transition">
+          <div class="col-span-3">
+            <div class="font-semibold leading-tight">${p.name}</div>
+            <div class="mono text-xs text-slate-500 mt-0.5">${p.county} · ${p.region}</div>
+          </div>
+          <div class="col-span-2 text-sm ${grad ? 'text-emerald-700 font-semibold' : 'text-slate-700'}">${p.weza_phase.replace(' — ', ' · ')}</div>
+          <div class="col-span-3 text-sm">
+            <span class="mono font-semibold">${p.impact_metric.value}</span>
+            <span class="text-slate-600"> ${p.impact_metric.label.toLowerCase()}</span>
+          </div>
+          <div class="col-span-1 mono text-xs ${sgOk ? 'text-emerald-700' : grad ? 'text-slate-500' : 'text-amber-700'}">${sgOk ? '✓' : grad ? 'closed' : 'in dev'}</div>
+          <div class="col-span-2 text-right mono text-sm">${grad ? '—' : '$' + p.annual_budget_usd.toLocaleString()}</div>
+          <div class="col-span-1 text-right"><a href="#" class="text-sm font-semibold text-tc-blue hover:underline">→</a></div>
+        </div>
+      `;
+    }).join('');
+  document.getElementById('partner-table').innerHTML = rows;
+</script>
+
+</body>
+</html>

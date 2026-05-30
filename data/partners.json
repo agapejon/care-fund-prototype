@@ -1,0 +1,284 @@
+{
+  "_meta": {
+    "source": "data-bigquery-wezadev (openmind graph) + curated for prototype",
+    "extracted_at": "2026-05-30",
+    "note": "Real partner names and program details from the WezaDev partner registry. Financial figures and donor-facing copy are illustrative pending partner approval before any public use."
+  },
+  "partners": [
+    {
+      "id": "wezesha-cbo",
+      "name": "Wezesha Community-Based Organization",
+      "tagline": "A women-led safety net for vulnerable families in Nakuru",
+      "county": "Nakuru",
+      "region": "Rift Valley",
+      "founded": 2014,
+      "sectors": ["child welfare", "women's economic empowerment"],
+      "weza_phase": "Phase 1 — Learning & Decision Making",
+      "story_hook": "Started by a circle of mothers who refused to watch another child go hungry on their street.",
+      "leader": {
+        "name": "Caroline Wangui",
+        "role": "Executive Director",
+        "quote": "We don't rescue families. We walk with them until they don't need us anymore."
+      },
+      "beneficiaries_2025": 412,
+      "active_programs": [
+        "Family strengthening case management",
+        "Adolescent girls savings circles",
+        "Kitchen garden training"
+      ],
+      "monthly_ask_kes": 85000,
+      "monthly_ask_usd": 660,
+      "annual_budget_usd": 14200,
+      "impact_metric": {
+        "label": "Children kept out of institutional care",
+        "value": 38,
+        "period": "Jan–May 2026"
+      },
+      "safeguarding_status": "Compliant — last audit 2026-03",
+      "me_status": "Outcomes reporting quarterly to Weza",
+      "image_alt": "Five women in colorful kitenge standing outside a tin-roofed community center in Nakuru"
+    },
+    {
+      "id": "collective-community-action",
+      "name": "Collective Community Action",
+      "tagline": "Psycho-social support in 12 government children's institutions across Nairobi",
+      "county": "Nairobi",
+      "region": "Nairobi",
+      "founded": 2009,
+      "sectors": ["child welfare", "mental health", "alternative education"],
+      "weza_phase": "Phase 2 — Preparing for Transition",
+      "story_hook": "The bridge between a child in a state institution and a future they can choose.",
+      "leader": {
+        "name": "Pastor Daniel Mwangi",
+        "role": "Founding Director",
+        "quote": "Every child we see has a story the system never asked to hear."
+      },
+      "beneficiaries_2025": 1840,
+      "active_programs": [
+        "Trauma-informed counseling in 12 statutory homes",
+        "Vocational bridge classes for adolescents",
+        "Family tracing & reintegration"
+      ],
+      "monthly_ask_kes": 240000,
+      "monthly_ask_usd": 1850,
+      "annual_budget_usd": 41000,
+      "impact_metric": {
+        "label": "Adolescents reintegrated with family",
+        "value": 73,
+        "period": "Jan–May 2026"
+      },
+      "safeguarding_status": "Compliant — Weza-trained child protection officers in each unit",
+      "me_status": "Real-time case data fed to Weza dashboard",
+      "image_alt": "A young man in school uniform in a counseling room, in profile, light from a single window"
+    },
+    {
+      "id": "victory-child-empowerment",
+      "name": "Victory Child Empowerment Organization (VCE Kenya)",
+      "tagline": "Kisii County's quietest revolution in early childhood development",
+      "county": "Kisii",
+      "region": "Western",
+      "founded": 2017,
+      "sectors": ["early childhood", "education", "nutrition"],
+      "weza_phase": "Phase 1 — Learning & Decision Making",
+      "story_hook": "Where mothers run the playgroups and grandmothers run the kitchen — and nobody asked permission from a donor.",
+      "leader": {
+        "name": "Grace Mokeira",
+        "role": "Programs Lead",
+        "quote": "We measure success by which children stop being absent on Monday mornings."
+      },
+      "beneficiaries_2025": 287,
+      "active_programs": [
+        "Community-run ECD centers (3 sites)",
+        "Caregiver nutrition coaching",
+        "Birth registration drives"
+      ],
+      "monthly_ask_kes": 65000,
+      "monthly_ask_usd": 505,
+      "annual_budget_usd": 10800,
+      "impact_metric": {
+        "label": "Children meeting age-appropriate milestones",
+        "value": "82%",
+        "period": "Q1 2026"
+      },
+      "safeguarding_status": "In development — Weza capacity build in progress",
+      "me_status": "Quarterly outcomes reporting",
+      "image_alt": "Toddler holding a wooden block in a sunlit village ECD center, a teacher's hand visible at the edge"
+    },
+    {
+      "id": "mercy-heart",
+      "name": "Mercy Heart Organization",
+      "tagline": "What 'graduated' actually looks like — a CBO that no longer needs rescue funding",
+      "county": "Meru",
+      "region": "Eastern",
+      "founded": 2011,
+      "sectors": ["child welfare", "family strengthening"],
+      "weza_phase": "Phase 3 — Graduated (safe closure)",
+      "story_hook": "Mercy Heart finished what it started. The residential home is closed, the children are home, and the team now mentors other CBOs.",
+      "leader": {
+        "name": "Beth Kagwiria",
+        "role": "Founder, now Weza Peer Mentor",
+        "quote": "Closure is not failure. Closure is the proof that it worked."
+      },
+      "beneficiaries_2025": 0,
+      "active_programs": [
+        "Peer mentoring for CBOs in Phase 1 and 2",
+        "Family follow-up (24-month post-transition)"
+      ],
+      "monthly_ask_kes": 0,
+      "monthly_ask_usd": 0,
+      "annual_budget_usd": 0,
+      "impact_metric": {
+        "label": "Children safely reunited with family (lifetime)",
+        "value": 167,
+        "period": "2011–2025"
+      },
+      "safeguarding_status": "Closed with full handover documentation",
+      "me_status": "Endline evaluation complete; published case study",
+      "image_alt": "An empty, freshly painted classroom — chairs stacked, sunlight on a polished floor",
+      "display_as": "graduated_proof_point"
+    },
+    {
+      "id": "lenana-cbo",
+      "name": "Lenana CBO",
+      "tagline": "Working with Maasai families on the edge of Narok",
+      "county": "Narok",
+      "region": "Rift Valley",
+      "founded": 2019,
+      "sectors": ["girls' education", "FGM prevention", "pastoralist livelihoods"],
+      "weza_phase": "Phase 1 — Learning & Decision Making",
+      "story_hook": "A small team going door to door across a county the size of Connecticut.",
+      "leader": {
+        "name": "Sankale Ole Ntutu",
+        "role": "Director",
+        "quote": "Our work is not against tradition. It's about giving girls one more option than their grandmothers had."
+      },
+      "beneficiaries_2025": 198,
+      "active_programs": [
+        "Alternative rite-of-passage ceremonies",
+        "Girls' boarding school sponsorship",
+        "Beekeeping cooperative (mothers' income)"
+      ],
+      "monthly_ask_kes": 95000,
+      "monthly_ask_usd": 735,
+      "annual_budget_usd": 15600,
+      "impact_metric": {
+        "label": "Girls supported to stay in school through Form 4",
+        "value": 41,
+        "period": "2024–2026 cohort"
+      },
+      "safeguarding_status": "Compliant — Weza-trained safeguarding lead",
+      "me_status": "Quarterly to Weza",
+      "image_alt": "Three Maasai girls in school uniform walking down a red-earth path, backs to camera"
+    },
+    {
+      "id": "zion-zone-tennis",
+      "name": "Zion Zone Tennis Foundation",
+      "tagline": "Tennis as the wedge into life skills and scholarship",
+      "county": "Kiambu",
+      "region": "Central",
+      "founded": 2016,
+      "sectors": ["sports for development", "scholarships", "livelihoods"],
+      "weza_phase": "Phase 2 — Preparing for Transition",
+      "story_hook": "If you can hold a tennis racket for two hours, you can hold a job interview for twenty minutes.",
+      "leader": {
+        "name": "James Otieno",
+        "role": "Head Coach & Director",
+        "quote": "Most of our players will never play professional tennis. All of them will leave with a CV that actually means something."
+      },
+      "beneficiaries_2025": 156,
+      "active_programs": [
+        "After-school tennis + life skills (3 sites)",
+        "Secondary school scholarship fund",
+        "Coach-the-coach training for other youth programs"
+      ],
+      "monthly_ask_kes": 120000,
+      "monthly_ask_usd": 925,
+      "annual_budget_usd": 19500,
+      "impact_metric": {
+        "label": "Scholarship recipients enrolled in secondary school",
+        "value": 28,
+        "period": "2026 academic year"
+      },
+      "safeguarding_status": "Compliant",
+      "me_status": "Outcomes tracked via Weza M&E pipeline",
+      "image_alt": "A teenager mid-serve on a cracked tarmac court at golden hour"
+    },
+    {
+      "id": "mck-mombasa",
+      "name": "MCK Mombasa Community Centre",
+      "tagline": "Coast-region transition specialists in Tononoka, Mombasa",
+      "county": "Mombasa",
+      "region": "Coast",
+      "founded": 2008,
+      "sectors": ["child welfare", "family-based care transition"],
+      "weza_phase": "Phase 3 — Implementing Transition",
+      "story_hook": "An urban CBO closing its residential program and rebuilding around family-based care.",
+      "leader": {
+        "name": "Rev. Esther Ndeti",
+        "role": "Centre Coordinator",
+        "quote": "We are doing what we wish someone had asked us to do twenty years ago."
+      },
+      "beneficiaries_2025": 94,
+      "active_programs": [
+        "Reintegration case management",
+        "Foster carer recruitment + training",
+        "Post-reunification family support (18 months)"
+      ],
+      "monthly_ask_kes": 185000,
+      "monthly_ask_usd": 1430,
+      "annual_budget_usd": 31200,
+      "impact_metric": {
+        "label": "Children successfully reunified with family",
+        "value": 47,
+        "period": "Jan–May 2026"
+      },
+      "safeguarding_status": "Compliant — full Weza audit 2026-02",
+      "me_status": "Real-time case data fed to Weza dashboard",
+      "image_alt": "A grandmother and grandchild walking up to a coral-stone home in coastal Mombasa"
+    },
+    {
+      "id": "a-childs-hope",
+      "name": "A Child's Hope",
+      "tagline": "Peer-led CBO mentoring other CBOs through the transition",
+      "county": "Nairobi",
+      "region": "Nairobi",
+      "founded": 2006,
+      "sectors": ["peer mentoring", "child welfare", "technical assistance"],
+      "weza_phase": "Peer Partner",
+      "story_hook": "The CBO that the other CBOs call when they need to figure out something hard.",
+      "leader": {
+        "name": "Dr. Mary Wanjiru",
+        "role": "Executive Director",
+        "quote": "We learned everything the slow way. Now we help others learn faster."
+      },
+      "beneficiaries_2025": 11,
+      "active_programs": [
+        "Peer mentoring for 11 CBOs in Phases 1–2",
+        "Convening: quarterly CBO learning forums",
+        "Field-tested safeguarding playbook (open source)"
+      ],
+      "monthly_ask_kes": 145000,
+      "monthly_ask_usd": 1120,
+      "annual_budget_usd": 24500,
+      "impact_metric": {
+        "label": "CBOs receiving structured peer mentorship",
+        "value": 11,
+        "period": "2026"
+      },
+      "safeguarding_status": "Compliant — gold standard",
+      "me_status": "Network-level outcomes reporting",
+      "image_alt": "Two facilitators at a flipchart with a circle of CBO directors taking notes"
+    }
+  ],
+  "portfolio_aggregates": {
+    "total_partners_active": 7,
+    "total_partners_graduated": 1,
+    "geographic_coverage_counties": ["Nakuru", "Nairobi", "Kisii", "Meru", "Narok", "Kiambu", "Mombasa"],
+    "regional_coverage": ["Rift Valley", "Nairobi", "Western", "Eastern", "Central", "Coast"],
+    "total_beneficiaries_2025": 2987,
+    "combined_annual_budget_usd": 156800,
+    "weighted_safeguarding_compliance": "87%",
+    "partners_in_active_capacity_build": 4,
+    "average_weza_engagement_months": 18
+  }
+}

@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>The Care Fund — Build your own impact portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="../shared/partner-data.js"></script>
+  <style>
+    body { font-family: 'DM Sans', system-ui, sans-serif; background: #FAFAF7; color: #1F1B16; }
+    .display { font-family: 'Instrument Serif', Georgia, serif; }
+    .mono { font-family: 'JetBrains Mono', monospace; }
+    .tc-green { color: #14532D; }
+    .bg-tc-green { background: #14532D; }
+    .bg-tc-green-hover:hover { background: #052E16; }
+    .bg-tc-lime { background: #BEF264; }
+    .card-grad-1 { background: linear-gradient(135deg, #BEF264 0%, #14532D 100%); }
+    .card-grad-2 { background: linear-gradient(135deg, #FB923C 0%, #9A3412 100%); }
+    .card-grad-3 { background: linear-gradient(135deg, #FCA5A5 0%, #7F1D1D 100%); }
+    .card-grad-4 { background: linear-gradient(135deg, #BAE6FD 0%, #075985 100%); }
+    .card-grad-5 { background: linear-gradient(135deg, #FEF3C7 0%, #92400E 100%); }
+    .card-grad-6 { background: linear-gradient(135deg, #DDD6FE 0%, #4C1D95 100%); }
+    .card-grad-7 { background: linear-gradient(135deg, #99F6E4 0%, #134E4A 100%); }
+    input[type="range"] { -webkit-appearance: none; height: 4px; background: #D6D3D1; border-radius: 999px; }
+    input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 18px; height: 18px; background: #14532D; border-radius: 999px; cursor: pointer; }
+    .sticky-side { position: sticky; top: 80px; }
+    .hero-photo { position: relative; overflow: hidden; border-radius: 1.5rem; background: #14532D; }
+    .hero-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .fund-photo { position: relative; overflow: hidden; }
+    .fund-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .fund-photo::after {
+      content: ''; position: absolute; inset: 0; pointer-events: none;
+      background: linear-gradient(180deg, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0) 35%, rgba(0,0,0,0) 50%, rgba(0,0,0,0.6) 100%);
+    }
+    .grad-photo { position: relative; overflow: hidden; }
+    .grad-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  </style>
+</head>
+<body>
+
+<nav class="bg-white border-b border-stone-200 sticky top-0 z-30">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    <div class="flex items-center gap-3">
+      <span class="display text-2xl font-semibold italic">The Care Fund</span>
+      <span class="text-xs text-stone-500 hidden md:inline">thecare.fund/funders</span>
+    </div>
+    <div class="text-sm flex items-center gap-6">
+      <a href="#build" class="hover:underline">Build a portfolio</a>
+      <a href="#diligence" class="hover:underline">Diligence</a>
+      <a href="#reporting" class="hover:underline">Reporting</a>
+      <a href="retail.html" class="text-stone-500 hover:text-stone-900">For Kenyan donors →</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="border-b border-stone-200">
+  <div class="max-w-7xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
+    <div class="md:col-span-7">
+      <div class="text-xs uppercase tracking-widest tc-green mb-4 font-semibold">For family offices, DAFs, and foundations</div>
+      <h1 class="display text-6xl md:text-7xl font-semibold leading-[1.0] mb-6">
+        Build your own portfolio. <span class="italic">Or take ours.</span>
+      </h1>
+      <p class="text-xl text-stone-700 mb-8 max-w-2xl leading-relaxed">
+        Allocate to a Weza-curated pooled fund — or compose your own across our verified Kenyan CBOs.
+        We deliver verified outcomes, principal-ready reporting, and (when it works) the graduation of CBOs from grant dependency.
+      </p>
+      <div class="flex flex-wrap items-center gap-3">
+        <a href="#build" class="bg-tc-green bg-tc-green-hover text-white font-semibold rounded-full px-7 py-3.5 transition">
+          Compose a portfolio →
+        </a>
+        <a href="#diligence" class="border border-stone-300 text-stone-900 font-semibold rounded-full px-7 py-3.5 hover:bg-white transition">
+          Download diligence pack
+        </a>
+      </div>
+    </div>
+    <div class="md:col-span-5">
+      <div class="hero-photo aspect-[4/5] shadow-xl">
+        <img src="../shared/photos/workshop-care-pool.jpg" alt="Weza-facilitated portfolio program-design session with partner CBOs" />
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- BUILD YOUR OWN -->
+<section id="build" class="max-w-7xl mx-auto px-6 py-16">
+  <div class="mb-10">
+    <h2 class="display text-5xl font-semibold mb-3">Compose your allocation.</h2>
+    <p class="text-stone-700 max-w-2xl">Drag the sliders. We'll show you the resulting portfolio shape, projected beneficiaries, geographic spread, and graduation horizon. Minimum aggregate: $25,000/year.</p>
+  </div>
+
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+    <!-- LEFT: partner allocation sliders -->
+    <div class="lg:col-span-7">
+      <div class="bg-white border border-stone-200 rounded-2xl overflow-hidden">
+        <div class="px-6 py-4 border-b border-stone-200 bg-stone-50 flex items-center justify-between">
+          <div class="font-semibold">Allocate across partners</div>
+          <button class="text-xs text-tc-green font-semibold hover:underline">Reset to recommended</button>
+        </div>
+        <div id="allocator"></div>
+      </div>
+      <div class="mt-4 flex items-center gap-4 text-xs text-stone-500">
+        <span>💡 Quick presets:</span>
+        <button class="font-semibold tc-green hover:underline">Equal-weight all</button>
+        <button class="font-semibold tc-green hover:underline">Child Welfare only</button>
+        <button class="font-semibold tc-green hover:underline">Pastoralist + Girls</button>
+        <button class="font-semibold tc-green hover:underline">Phase 1 incubator</button>
+      </div>
+    </div>
+
+    <!-- RIGHT: sticky summary -->
+    <div class="lg:col-span-5">
+      <div class="sticky-side bg-tc-green text-white rounded-2xl p-7">
+        <div class="text-xs uppercase tracking-widest text-emerald-200 mb-4 font-semibold">Your portfolio · live</div>
+
+        <div class="mb-6">
+          <div class="display text-5xl font-semibold" id="total-amount">$0</div>
+          <div class="text-emerald-100 text-sm">total annual allocation</div>
+        </div>
+
+        <div class="space-y-4 border-t border-emerald-800 pt-5 mb-6">
+          <div class="flex items-baseline justify-between">
+            <span class="text-emerald-100 text-sm">Partners selected</span>
+            <span class="mono font-semibold" id="num-partners">0</span>
+          </div>
+          <div class="flex items-baseline justify-between">
+            <span class="text-emerald-100 text-sm">Projected beneficiaries / yr</span>
+            <span class="mono font-semibold" id="num-beneficiaries">0</span>
+          </div>
+          <div class="flex items-baseline justify-between">
+            <span class="text-emerald-100 text-sm">Geographic spread</span>
+            <span class="mono font-semibold" id="num-counties">0 counties</span>
+          </div>
+          <div class="flex items-baseline justify-between">
+            <span class="text-emerald-100 text-sm">Safeguarding compliance</span>
+            <span class="mono font-semibold" id="sg-compliance">—</span>
+          </div>
+          <div class="flex items-baseline justify-between">
+            <span class="text-emerald-100 text-sm">Portfolio phase mix</span>
+            <span class="mono font-semibold text-right" id="phase-mix">—</span>
+          </div>
+        </div>
+
+        <div class="bg-emerald-900/50 rounded-xl p-4 mb-5 text-sm">
+          <div class="text-emerald-200 text-xs uppercase tracking-widest mb-2">Minimum allocation</div>
+          <div id="min-warning" class="font-semibold">$25,000/yr minimum</div>
+        </div>
+
+        <button id="commit" class="w-full bg-tc-lime text-tc-green font-semibold rounded-full py-3.5 hover:bg-white transition disabled:opacity-50">
+          Schedule a portfolio review →
+        </button>
+        <div class="text-xs text-emerald-200 mt-3 text-center">No commitment. We confirm allocations via grant agreement, not via website button.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- POOLED FUND PRESETS -->
+<section class="border-y border-stone-200 bg-white py-16">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="flex items-baseline justify-between mb-8">
+      <div>
+        <h2 class="display text-4xl font-semibold mb-2">Don't want to compose? Take a curated fund.</h2>
+        <p class="text-stone-600">Two Weza-managed pooled funds with their own theses, M&amp;E logframes, and reporting cadences.</p>
+      </div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+      <div class="border border-stone-200 rounded-2xl overflow-hidden hover:shadow-lg transition bg-white">
+        <div class="fund-photo h-48 relative bg-tc-green">
+          <img src="../shared/photos/scene-counseling-circle.jpg" alt="Counseling and case-management session in a partner CBO program area" />
+          <div class="absolute bottom-4 left-5 text-white z-10">
+            <div class="text-xs uppercase tracking-widest opacity-90 mb-1">TCF · Child Welfare Portfolio</div>
+            <div class="display text-3xl font-semibold">Family-based child welfare</div>
+          </div>
+        </div>
+        <div class="p-6">
+          <p class="text-stone-700 mb-5 text-sm leading-relaxed">5 CBOs across Nairobi, Mombasa, Meru, Nakuru, Kisii. Target 30% portfolio graduation by 2033.</p>
+          <div class="grid grid-cols-3 gap-3 text-sm border-t border-stone-100 pt-5">
+            <div><div class="mono font-semibold">5</div><div class="text-xs text-stone-500">partners</div></div>
+            <div><div class="mono font-semibold">2,478</div><div class="text-xs text-stone-500">beneficiaries</div></div>
+            <div><div class="mono font-semibold">$25K</div><div class="text-xs text-stone-500">min allocation</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="border border-stone-200 rounded-2xl overflow-hidden hover:shadow-lg transition bg-white">
+        <div class="fund-photo h-48 relative bg-tc-green">
+          <img src="../shared/photos/leader-at-cbo-gate.jpg" alt="A CBO leader at her organization's community center entrance" />
+          <div class="absolute bottom-4 left-5 text-white z-10">
+            <div class="text-xs uppercase tracking-widest opacity-90 mb-1">TCF · Adolescent Girls Fund</div>
+            <div class="display text-3xl font-semibold">Girls' rights &amp; futures</div>
+          </div>
+        </div>
+        <div class="p-6">
+          <p class="text-stone-700 mb-5 text-sm leading-relaxed">3 CBOs working with adolescent girls. Education retention, alternative rites, livelihoods. Pastoralist-weighted.</p>
+          <div class="grid grid-cols-3 gap-3 text-sm border-t border-stone-100 pt-5">
+            <div><div class="mono font-semibold">3</div><div class="text-xs text-stone-500">partners</div></div>
+            <div><div class="mono font-semibold">395</div><div class="text-xs text-stone-500">beneficiaries</div></div>
+            <div><div class="mono font-semibold">$25K</div><div class="text-xs text-stone-500">min allocation</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GRADUATION + REPORTING -->
+<section id="reporting" class="max-w-7xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-2 gap-10">
+  <div class="bg-tc-green text-white rounded-3xl overflow-hidden">
+    <div class="grad-photo aspect-[16/9]">
+      <img src="../shared/photos/cohort-outdoor-graduation.jpg" alt="A graduating cohort of CBO leaders outside a community center" />
+    </div>
+    <div class="p-10">
+    <div class="text-xs uppercase tracking-widest text-emerald-200 mb-3 font-semibold">The KPI nobody else publishes</div>
+    <h3 class="display text-4xl font-semibold leading-tight mb-5">12.5% of our portfolio has graduated.</h3>
+    <p class="text-emerald-100 mb-5 leading-relaxed">
+      Mercy Heart closed its residential home in 2025 after 14 years and 167 children reunified with family.
+      The team now mentors Phase 1 CBOs.
+    </p>
+    <p class="text-emerald-100 mb-7 leading-relaxed">
+      Our long-run target is 30% of the portfolio graduated within 7 years of entry.
+      It's the most unusual KPI in the sector — and the only one that matters.
+    </p>
+    <a href="#" class="inline-block bg-tc-lime text-tc-green font-semibold rounded-full px-5 py-3 hover:bg-white transition">Read the Mercy Heart case study →</a>
+    </div>
+  </div>
+  <div class="bg-white border border-stone-200 rounded-3xl p-10">
+    <div class="text-xs uppercase tracking-widest tc-green mb-3 font-semibold">What you'll receive</div>
+    <h3 class="display text-4xl font-semibold leading-tight mb-5">Reporting designed for your principal.</h3>
+    <div class="space-y-4 mb-7">
+      <div class="flex gap-4">
+        <div class="mono text-xs bg-stone-100 rounded px-2 py-1 mt-1 h-fit">Q1·Q2·Q3·Q4</div>
+        <div>
+          <div class="font-semibold mb-1">Quarterly report · 8–12pp</div>
+          <div class="text-sm text-stone-600">Portfolio KPI delta, two partner spotlights, risk &amp; safeguarding log, financial: disbursement vs allocation.</div>
+        </div>
+      </div>
+      <div class="flex gap-4">
+        <div class="mono text-xs bg-stone-100 rounded px-2 py-1 mt-1 h-fit">Annual</div>
+        <div>
+          <div class="font-semibold mb-1">Annual report · 30–50pp</div>
+          <div class="text-sm text-stone-600">Full M&amp;E, audited financials, graduation cohort review, 3-5 case studies, forward-looking strategy.</div>
+        </div>
+      </div>
+    </div>
+    <a href="#" class="inline-block bg-tc-green bg-tc-green-hover text-white font-semibold rounded-full px-5 py-3 transition">Sample Q1 2026 report (PDF)</a>
+  </div>
+</section>
+
+<!-- DILIGENCE -->
+<section id="diligence" class="max-w-3xl mx-auto px-6 py-16 text-center">
+  <h2 class="display text-5xl font-semibold mb-4">Read before we talk.</h2>
+  <p class="text-lg text-stone-700 mb-8">
+    Diligence pack is open — no email gate. 38pp PDF, updated quarterly. Includes fund structure, M&amp;E framework, safeguarding posture, audited financials, theory of change, case studies.
+  </p>
+  <a href="#" class="inline-block bg-tc-green bg-tc-green-hover text-white font-semibold rounded-full px-7 py-3.5 transition">Download diligence pack</a>
+</section>
+
+<footer class="bg-stone-900 text-white py-10">
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8 text-sm">
+    <div>
+      <div class="display text-2xl italic mb-2">The Care Fund</div>
+      <div class="text-stone-400 mono text-xs">thecare.fund · a Weza initiative</div>
+    </div>
+    <div class="text-stone-300">
+      <div class="font-semibold text-white mb-2">Portfolio team</div>
+      <div>Manager: <span class="text-white font-medium">Aisha Karanja</span></div>
+      <div>M&amp;E lead: <span class="text-white font-medium">Dr. Phoebe Ouma</span></div>
+      <div>Safeguarding: <span class="text-white font-medium">Charity Chesang</span></div>
+    </div>
+    <div class="md:text-right flex flex-col gap-1 text-stone-300">
+      <a href="retail.html" class="hover:text-white">For Kenyan donors</a>
+      <a href="#" class="hover:text-white">Annual report</a>
+      <a href="#" class="hover:text-white">Public ledger</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const partners = window.PARTNER_DATA.partners.filter(p => p.weza_phase !== 'Peer Partner' && p.display_as !== 'graduated_proof_point');
+
+  // Build allocator UI
+  const allocator = document.getElementById('allocator');
+  const initial = {};
+  allocator.innerHTML = partners.map((p, i) => {
+    const max = p.annual_budget_usd;
+    const start = Math.round(max * 0.35);
+    initial[p.id] = start;
+    return `
+      <div class="px-6 py-5 border-b border-stone-100 grid grid-cols-12 gap-4 items-center" data-pid="${p.id}">
+        <div class="col-span-12 md:col-span-4">
+          <div class="font-semibold leading-tight">${p.name}</div>
+          <div class="mono text-xs text-stone-500 mt-0.5">${p.county} · ${p.weza_phase.replace(' — ',' · ')}</div>
+        </div>
+        <div class="col-span-9 md:col-span-6">
+          <input type="range" min="0" max="${max}" step="500" value="${start}" class="w-full slider" data-pid="${p.id}" data-max="${max}" data-beneficiaries="${p.beneficiaries_2025}" data-county="${p.county}" data-sg="${p.safeguarding_status.startsWith('Compliant') ? 1 : 0}" data-phase="${p.weza_phase}" />
+          <div class="flex justify-between text-xs text-stone-400 mono mt-1">
+            <span>$0</span>
+            <span>full need: $${max.toLocaleString()}</span>
+          </div>
+        </div>
+        <div class="col-span-3 md:col-span-2 text-right">
+          <div class="mono font-semibold" id="amt-${p.id}">$${start.toLocaleString()}</div>
+          <div class="text-xs text-stone-500" id="pct-${p.id}">${Math.round(100*start/max)}% of need</div>
+        </div>
+      </div>
+    `;
+  }).join('');
+
+  function recompute() {
+    const sliders = document.querySelectorAll('.slider');
+    let total = 0;
+    let activeCount = 0;
+    let projectedBen = 0;
+    const counties = new Set();
+    let sgCovered = 0;
+    let sgActive = 0;
+    const phaseCount = { '1': 0, '2': 0, '3': 0 };
+
+    sliders.forEach(s => {
+      const v = parseInt(s.value);
+      const pid = s.dataset.pid;
+      const max = parseInt(s.dataset.max);
+      total += v;
+      document.getElementById('amt-' + pid).textContent = '$' + v.toLocaleString();
+      document.getElementById('pct-' + pid).textContent = Math.round(100*v/max) + '% of need';
+      if (v > 0) {
+        activeCount++;
+        const propor = v / max;
+        projectedBen += Math.round(parseInt(s.dataset.beneficiaries) * propor);
+        counties.add(s.dataset.county);
+        sgActive++;
+        if (s.dataset.sg === '1') sgCovered++;
+        const phase = s.dataset.phase.match(/Phase (\d)/);
+        if (phase) phaseCount[phase[1]] += 1;
+      }
+    });
+
+    document.getElementById('total-amount').textContent = '$' + total.toLocaleString();
+    document.getElementById('num-partners').textContent = activeCount;
+    document.getElementById('num-beneficiaries').textContent = projectedBen.toLocaleString();
+    document.getElementById('num-counties').textContent = counties.size + ' counties';
+    document.getElementById('sg-compliance').textContent = sgActive > 0 ? Math.round(100*sgCovered/sgActive) + '%' : '—';
+    document.getElementById('phase-mix').textContent = `${phaseCount['1']}·${phaseCount['2']}·${phaseCount['3']}  (P1·P2·P3)`;
+
+    const minOk = total >= 25000;
+    const warn = document.getElementById('min-warning');
+    warn.textContent = minOk ? '✓ Meets $25,000 minimum' : `Add $${(25000-total).toLocaleString()} to meet minimum`;
+    warn.className = minOk ? 'font-semibold text-emerald-300' : 'font-semibold text-amber-300';
+    document.getElementById('commit').disabled = !minOk;
+  }
+
+  document.querySelectorAll('.slider').forEach(s => s.addEventListener('input', recompute));
+  recompute();
+</script>
+
+</body>
+</html>

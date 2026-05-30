@@ -1,0 +1,718 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>The Care Fund — Feature Gallery</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=DM+Sans:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="shared/features.js"></script>
+  <script src="shared/feature-demos.js"></script>
+  <style>
+    :root {
+      /* Theme defaults (neutral) */
+      --font-display: 'Inter', system-ui, sans-serif;
+      --font-body: 'Inter', system-ui, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+      --color-bg: #FAFAF7;
+      --color-surface: #FFFFFF;
+      --color-text: #0F172A;
+      --color-text-mute: #64748B;
+      --color-border: #E2E8F0;
+      --color-border-strong: #0F172A;
+      --color-accent: #0F172A;
+      --color-accent-soft: #F1F5F9;
+      --color-vote-love: #16A34A;
+      --color-vote-like: #2563EB;
+      --color-vote-maybe: #64748B;
+      --color-vote-cut: #DC2626;
+      --radius-card: 0.5rem;
+      --radius-btn: 0.375rem;
+      --radius-chip: 9999px;
+    }
+
+    /* Direction A — Warm Storytelling */
+    [data-theme="A"] {
+      --font-display: 'Fraunces', Georgia, serif;
+      --font-body: 'Inter', system-ui, sans-serif;
+      --color-bg: #FBF7F1;
+      --color-surface: #FFFFFF;
+      --color-text: #2D3A2E;
+      --color-text-mute: #6B7567;
+      --color-border: #E0D6C2;
+      --color-border-strong: #2D3A2E;
+      --color-accent: #A14535;
+      --color-accent-soft: #E8DFCF;
+      --radius-card: 0.125rem;
+      --radius-btn: 0.125rem;
+      --radius-chip: 0.125rem;
+    }
+
+    /* Direction B — Data-Led Impact */
+    [data-theme="B"] {
+      --font-display: 'Inter', system-ui, sans-serif;
+      --font-body: 'Inter', system-ui, sans-serif;
+      --color-bg: #F8FAFC;
+      --color-surface: #FFFFFF;
+      --color-text: #0F172A;
+      --color-text-mute: #64748B;
+      --color-border: #E2E8F0;
+      --color-border-strong: #0F172A;
+      --color-accent: #1D4ED8;
+      --color-accent-soft: #DBEAFE;
+      --radius-card: 0.5rem;
+      --radius-btn: 0.375rem;
+      --radius-chip: 0.25rem;
+    }
+
+    /* Direction C — Marketplace */
+    [data-theme="C"] {
+      --font-display: 'Instrument Serif', Georgia, serif;
+      --font-body: 'DM Sans', system-ui, sans-serif;
+      --color-bg: #FFFAF3;
+      --color-surface: #FFFFFF;
+      --color-text: #1F1B16;
+      --color-text-mute: #78716C;
+      --color-border: #E7E5E4;
+      --color-border-strong: #14532D;
+      --color-accent: #14532D;
+      --color-accent-soft: #DCFCE7;
+      --radius-card: 1rem;
+      --radius-btn: 9999px;
+      --radius-chip: 9999px;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--color-bg);
+      color: var(--color-text);
+      transition: background 0.2s, color 0.2s;
+    }
+    .display { font-family: var(--font-display); }
+    .mono { font-family: var(--font-mono); }
+    .surface { background: var(--color-surface); border-color: var(--color-border); }
+    .feature-card {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-card);
+      transition: all 0.15s;
+    }
+    .feature-card:hover { border-color: var(--color-border-strong); }
+    .chip {
+      display: inline-flex; align-items: center; gap: 0.25rem;
+      padding: 0.15rem 0.55rem;
+      font-size: 0.7rem; font-weight: 600;
+      border-radius: var(--radius-chip);
+      background: var(--color-accent-soft);
+      color: var(--color-accent);
+      white-space: nowrap;
+    }
+    .chip.persona { background: rgba(99,102,241,0.1); color: #4338CA; }
+    .chip.source { background: rgba(168,85,247,0.1); color: #7E22CE; }
+    .chip.novelty { background: rgba(245,158,11,0.1); color: #B45309; }
+    .chip.category { background: var(--color-accent-soft); color: var(--color-accent); }
+    .btn {
+      padding: 0.55rem 1rem;
+      border-radius: var(--radius-btn);
+      font-weight: 600;
+      font-size: 0.875rem;
+      border: 1px solid transparent;
+      transition: all 0.15s;
+      cursor: pointer;
+    }
+    .btn-primary { background: var(--color-accent); color: white; }
+    .btn-primary:hover { opacity: 0.9; }
+    .btn-secondary { background: var(--color-surface); color: var(--color-text); border-color: var(--color-border); }
+    .btn-secondary:hover { border-color: var(--color-border-strong); }
+    .vote-btn {
+      padding: 0.5rem 0.7rem;
+      border-radius: var(--radius-btn);
+      font-weight: 600;
+      font-size: 0.8rem;
+      border: 1px solid var(--color-border);
+      background: var(--color-surface);
+      color: var(--color-text);
+      cursor: pointer;
+      transition: all 0.15s;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      flex: 1;
+      justify-content: center;
+      min-width: 0;
+    }
+    .vote-btn:hover { border-color: var(--color-border-strong); }
+    .vote-btn[data-active="true"][data-vote="love"]  { background: var(--color-vote-love);  color: white; border-color: var(--color-vote-love); }
+    .vote-btn[data-active="true"][data-vote="like"]  { background: var(--color-vote-like);  color: white; border-color: var(--color-vote-like); }
+    .vote-btn[data-active="true"][data-vote="maybe"] { background: var(--color-vote-maybe); color: white; border-color: var(--color-vote-maybe); }
+    .vote-btn[data-active="true"][data-vote="cut"]   { background: var(--color-vote-cut);   color: white; border-color: var(--color-vote-cut); }
+    .vote-btn[data-active="true"][data-vote="skip"]  { background: #E2E8F0; color: var(--color-text); }
+    .filter-chip {
+      padding: 0.35rem 0.7rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      border-radius: var(--radius-chip);
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      color: var(--color-text-mute);
+      cursor: pointer;
+      transition: all 0.15s;
+      user-select: none;
+    }
+    .filter-chip:hover { border-color: var(--color-border-strong); color: var(--color-text); }
+    .filter-chip[data-active="true"] {
+      background: var(--color-accent);
+      border-color: var(--color-accent);
+      color: white;
+    }
+    .input {
+      padding: 0.5rem 0.75rem;
+      border-radius: var(--radius-btn);
+      border: 1px solid var(--color-border);
+      background: var(--color-surface);
+      color: var(--color-text);
+      font-family: var(--font-body);
+      font-size: 0.875rem;
+    }
+    .input:focus { outline: none; border-color: var(--color-border-strong); }
+    .agg-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.7rem;
+      font-family: var(--font-mono);
+    }
+    .agg-pill {
+      padding: 0.1rem 0.4rem;
+      border-radius: var(--radius-chip);
+      font-weight: 600;
+    }
+    .signal-consensus-love { background: rgba(22,163,74,0.12); color: #15803D; }
+    .signal-consensus-cut { background: rgba(220,38,38,0.12); color: #B91C1C; }
+    .signal-contested { background: rgba(245,158,11,0.15); color: #B45309; }
+    .signal-quiet { background: rgba(100,116,139,0.12); color: var(--color-text-mute); }
+    details > summary { list-style: none; cursor: pointer; }
+    details > summary::-webkit-details-marker { display: none; }
+    .theme-tag {
+      display: inline-block;
+      padding: 0.15rem 0.5rem;
+      border-radius: var(--radius-chip);
+      font-size: 0.7rem;
+      font-weight: 700;
+      font-family: var(--font-mono);
+    }
+    .theme-tag-A { background: #FBF7F1; color: #A14535; border: 1px solid #E0D6C2; }
+    .theme-tag-B { background: #DBEAFE; color: #1D4ED8; border: 1px solid #93C5FD; }
+    .theme-tag-C { background: #DCFCE7; color: #14532D; border: 1px solid #BBF7D0; }
+
+    .demo-frame {
+      transition: background 0.2s, border-color 0.2s;
+    }
+    .demo-stage {
+      background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-surface) 100%);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-card);
+      padding: 0.75rem;
+      margin: 0.75rem 0;
+      position: relative;
+    }
+    .demo-stage::before {
+      content: 'DEMO';
+      position: absolute;
+      top: 0.5rem;
+      right: 0.5rem;
+      font-family: var(--font-mono);
+      font-size: 0.55rem;
+      letter-spacing: 0.12em;
+      color: var(--color-text-mute);
+      background: var(--color-surface);
+      padding: 0.1rem 0.4rem;
+      border-radius: var(--radius-chip);
+      border: 1px solid var(--color-border);
+      z-index: 1;
+    }
+
+    @media (max-width: 900px) {
+      .layout-grid { grid-template-columns: 1fr !important; }
+      .filter-rail { position: relative !important; max-height: none !important; }
+    }
+  </style>
+</head>
+<body data-theme="">
+
+<!-- ─── TOP BAR ──────────────────────────────────────────────────────── -->
+<header class="surface border-b sticky top-0 z-30" style="border-bottom: 1px solid var(--color-border);">
+  <div class="max-w-[1400px] mx-auto px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+    <div class="flex items-center gap-3 flex-wrap">
+      <div>
+        <div class="display text-xl font-semibold leading-none">The Care Fund</div>
+        <div class="text-xs mono" style="color: var(--color-text-mute);">feature gallery · thecare.fund</div>
+      </div>
+      <span style="color: var(--color-text-mute);" class="hidden md:inline">·</span>
+      <a href="index.html" class="text-sm hover:underline" style="color: var(--color-text-mute);">← back to gallery</a>
+    </div>
+    <div class="flex flex-wrap items-center gap-2">
+      <input id="voter-name" class="input" placeholder="Your name (for voting)" style="width: 200px;" />
+      <div class="flex items-center gap-1 surface" style="border: 1px solid var(--color-border); border-radius: var(--radius-btn); padding: 2px;">
+        <button class="btn" data-theme-toggle="" id="theme-btn-default" style="padding: 0.3rem 0.6rem; font-size: 0.75rem;">neutral</button>
+        <button class="btn" data-theme-toggle="A" id="theme-btn-A" style="padding: 0.3rem 0.6rem; font-size: 0.75rem;">A · warm</button>
+        <button class="btn" data-theme-toggle="B" id="theme-btn-B" style="padding: 0.3rem 0.6rem; font-size: 0.75rem;">B · data</button>
+        <button class="btn" data-theme-toggle="C" id="theme-btn-C" style="padding: 0.3rem 0.6rem; font-size: 0.75rem;">C · market</button>
+      </div>
+      <button class="btn btn-secondary" id="export-btn">Export</button>
+      <label class="btn btn-secondary cursor-pointer">Import<input type="file" id="import-input" accept="application/json" class="hidden"/></label>
+    </div>
+  </div>
+</header>
+
+<!-- ─── INTRO BAND ─────────────────────────────────────────────────── -->
+<section class="max-w-[1400px] mx-auto px-6 pt-8 pb-4">
+  <h1 class="display text-3xl md:text-4xl font-semibold leading-tight mb-2">Vote on individual features.</h1>
+  <p class="text-base max-w-3xl" style="color: var(--color-text-mute);">
+    Each card is a discrete feature decision — taken from the six prototypes, the competitive analysis, or cross-pollinated from
+    other sectors. Set your name, pick votes, and toggle the visual theme to see how the same feature reads under each direction.
+    Votes persist locally. Use Export / Import to merge votes across reviewers. See <span class="mono text-xs">docs/specs/06-feature-gallery.md</span> for the model.
+  </p>
+</section>
+
+<!-- ─── MAIN LAYOUT ─────────────────────────────────────────────────── -->
+<main class="max-w-[1400px] mx-auto px-6 pb-16 layout-grid" style="display: grid; grid-template-columns: 260px 1fr; gap: 1.5rem; align-items: start;">
+
+  <!-- ─── FILTER RAIL ─────────────────────────────────────────────── -->
+  <aside class="filter-rail" style="position: sticky; top: 76px; max-height: calc(100vh - 100px); overflow-y: auto;">
+    <div class="surface" style="border: 1px solid var(--color-border); border-radius: var(--radius-card); padding: 1rem;">
+
+      <div class="text-xs uppercase tracking-widest font-semibold mb-2" style="color: var(--color-text-mute);">Summary</div>
+      <div id="summary" class="text-xs mono mb-4 space-y-1"></div>
+
+      <div class="text-xs uppercase tracking-widest font-semibold mb-2" style="color: var(--color-text-mute);">Persona</div>
+      <div id="filter-persona" class="flex flex-wrap gap-1 mb-4"></div>
+
+      <div class="text-xs uppercase tracking-widest font-semibold mb-2" style="color: var(--color-text-mute);">Category</div>
+      <div id="filter-category" class="flex flex-wrap gap-1 mb-4"></div>
+
+      <div class="text-xs uppercase tracking-widest font-semibold mb-2" style="color: var(--color-text-mute);">Source</div>
+      <div id="filter-source" class="flex flex-wrap gap-1 mb-4"></div>
+
+      <div class="text-xs uppercase tracking-widest font-semibold mb-2" style="color: var(--color-text-mute);">Novelty bet</div>
+      <div id="filter-novelty" class="flex flex-wrap gap-1 mb-4"></div>
+
+      <div class="text-xs uppercase tracking-widest font-semibold mb-2" style="color: var(--color-text-mute);">Signal</div>
+      <div id="filter-signal" class="flex flex-wrap gap-1 mb-4"></div>
+
+      <div class="text-xs uppercase tracking-widest font-semibold mb-2" style="color: var(--color-text-mute);">Vote status</div>
+      <div id="filter-voted" class="flex flex-wrap gap-1 mb-4"></div>
+
+      <button class="btn btn-secondary w-full text-xs" id="reset-filters">Reset filters</button>
+
+    </div>
+  </aside>
+
+  <!-- ─── FEATURE GRID ────────────────────────────────────────────── -->
+  <section>
+    <div class="flex items-baseline justify-between mb-3">
+      <div class="text-sm mono" id="count-display" style="color: var(--color-text-mute);">Loading…</div>
+      <div class="text-xs mono" style="color: var(--color-text-mute);">click vote · click again to unvote</div>
+    </div>
+    <div id="feature-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-3"></div>
+  </section>
+
+</main>
+
+<!-- ─── SCRIPT ──────────────────────────────────────────────────────── -->
+<script>
+(function() {
+  'use strict';
+
+  const VOTE_OPTIONS = [
+    { id: 'love',  label: 'Love',  emoji: '💚', weight:  2 },
+    { id: 'like',  label: 'Like',  emoji: '👍', weight:  1 },
+    { id: 'maybe', label: 'Maybe', emoji: '🤷', weight:  0 },
+    { id: 'cut',   label: 'Cut',   emoji: '✂️', weight: -2 },
+    { id: 'skip',  label: 'Skip',  emoji: '⏭',  weight: null }
+  ];
+
+  const PROTOTYPE_LABELS = {
+    'A-retail':        { name: 'A · Warm retail',     href: 'direction-a-warm-storytelling/retail.html' },
+    'A-institutional': { name: 'A · Warm inst.',      href: 'direction-a-warm-storytelling/institutional.html' },
+    'B-retail':        { name: 'B · Data retail',     href: 'direction-b-data-led-impact/retail.html' },
+    'B-institutional': { name: 'B · Data inst.',      href: 'direction-b-data-led-impact/institutional.html' },
+    'C-retail':        { name: 'C · Market retail',   href: 'direction-c-marketplace/retail.html' },
+    'C-institutional': { name: 'C · Market inst.',    href: 'direction-c-marketplace/institutional.html' }
+  };
+
+  // ─── STATE ─────────────────────────────────────────────────────
+  const state = {
+    voter: localStorage.getItem('tcf_current_voter') || '',
+    filters: {
+      persona: new Set(),
+      category: new Set(),
+      source: new Set(),
+      novelty: new Set(),
+      signal: new Set(),
+      voted: new Set()
+    }
+  };
+
+  // ─── VOTE STORAGE ──────────────────────────────────────────────
+  const voterSlug = (name) => (name || '').trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  const voterKey = (name) => 'tcf_votes_' + voterSlug(name);
+
+  function getVotes(voter) {
+    if (!voter) return {};
+    try { return JSON.parse(localStorage.getItem(voterKey(voter))) || {}; } catch { return {}; }
+  }
+  function setVote(voter, featureId, vote) {
+    if (!voter) return;
+    const v = getVotes(voter);
+    if (vote === null) delete v[featureId]; else v[featureId] = vote;
+    localStorage.setItem(voterKey(voter), JSON.stringify(v));
+  }
+  function listVoters() {
+    return Object.keys(localStorage)
+      .filter(k => k.startsWith('tcf_votes_'))
+      .map(k => k.replace(/^tcf_votes_/, ''));
+  }
+  function getAllVotesForFeature(featureId) {
+    const votes = [];
+    listVoters().forEach(slug => {
+      try {
+        const v = JSON.parse(localStorage.getItem('tcf_votes_' + slug)) || {};
+        if (v[featureId]) votes.push({ voter: slug, vote: v[featureId] });
+      } catch {}
+    });
+    return votes;
+  }
+
+  function aggregateSignal(featureId) {
+    const all = getAllVotesForFeature(featureId);
+    if (all.length === 0) return { signal: 'quiet', counts: { love: 0, like: 0, maybe: 0, cut: 0 }, voters: 0 };
+    const counts = { love: 0, like: 0, maybe: 0, cut: 0 };
+    all.forEach(({ vote }) => { if (counts[vote] !== undefined) counts[vote]++; });
+    let signal = 'quiet';
+    if (counts.love >= 3 && counts.cut === 0) signal = 'consensus-love';
+    else if (counts.cut >= 3 && counts.love === 0) signal = 'consensus-cut';
+    else if (counts.love > 0 && counts.cut > 0) signal = 'contested';
+    else if (counts.love + counts.like + counts.cut === 0) signal = 'quiet';
+    else signal = 'mixed';
+    return { signal, counts, voters: all.length };
+  }
+
+  // ─── FILTERING ─────────────────────────────────────────────────
+  function visibleFeatures() {
+    const myVotes = getVotes(state.voter);
+    return window.FEATURES.filter(f => {
+      // Persona
+      if (state.filters.persona.size && !f.personas.some(p => state.filters.persona.has(p))) return false;
+      // Category
+      if (state.filters.category.size && !state.filters.category.has(f.category)) return false;
+      // Source
+      if (state.filters.source.size && !state.filters.source.has(f.source)) return false;
+      // Novelty
+      if (state.filters.novelty.size && !state.filters.novelty.has(f.novelty)) return false;
+      // Vote status
+      if (state.filters.voted.size) {
+        const myVote = myVotes[f.id];
+        const isVoted = !!myVote;
+        if (state.filters.voted.has('voted') && !isVoted) return false;
+        if (state.filters.voted.has('unvoted') && isVoted) return false;
+      }
+      // Signal
+      if (state.filters.signal.size) {
+        const sig = aggregateSignal(f.id).signal;
+        if (!state.filters.signal.has(sig)) return false;
+      }
+      return true;
+    });
+  }
+
+  // ─── RENDERING ─────────────────────────────────────────────────
+  function renderChip(label, klass = '', emoji = '') {
+    return `<span class="chip ${klass}">${emoji ? emoji + ' ' : ''}${label}</span>`;
+  }
+
+  function renderFilterChips() {
+    const make = (containerId, items, group) => {
+      const el = document.getElementById(containerId);
+      el.innerHTML = items.map(it => `
+        <button class="filter-chip" data-filter-group="${group}" data-filter-value="${it.id}"
+                data-active="${state.filters[group].has(it.id)}">
+          ${it.emoji ? it.emoji + ' ' : ''}${it.label}
+        </button>
+      `).join('');
+    };
+    make('filter-category', window.FEATURE_CATEGORIES, 'category');
+    make('filter-persona', window.FEATURE_PERSONAS, 'persona');
+    make('filter-source', window.FEATURE_SOURCES, 'source');
+    make('filter-novelty', window.FEATURE_NOVELTY, 'novelty');
+    make('filter-signal', [
+      { id: 'consensus-love', label: 'Consensus love' },
+      { id: 'consensus-cut', label: 'Consensus cut' },
+      { id: 'contested', label: 'Contested' },
+      { id: 'quiet', label: 'Quiet' }
+    ], 'signal');
+    make('filter-voted', [
+      { id: 'voted', label: 'Voted by me' },
+      { id: 'unvoted', label: 'Not yet voted' }
+    ], 'voted');
+  }
+
+  function renderFeatureCard(f) {
+    const myVotes = getVotes(state.voter);
+    const myVote = myVotes[f.id] || null;
+    const agg = aggregateSignal(f.id);
+    const cat = window.FEATURE_CATEGORIES.find(c => c.id === f.category);
+    const personaLabels = f.personas.map(p => {
+      const pp = window.FEATURE_PERSONAS.find(x => x.id === p);
+      return pp ? pp.label : p;
+    });
+    const sourceLabel = (window.FEATURE_SOURCES.find(s => s.id === f.source) || {}).label || f.source;
+    const noveltyLabel = (window.FEATURE_NOVELTY.find(n => n.id === f.novelty) || {}).label || f.novelty;
+
+    const protoLinks = (f.prototypes || []).map(p => {
+      const pp = PROTOTYPE_LABELS[p];
+      if (!pp) return '';
+      return `<a href="${pp.href}" target="_blank" class="theme-tag theme-tag-${p[0]}">${pp.name}</a>`;
+    }).join(' ');
+
+    const voteButtons = VOTE_OPTIONS.map(v => `
+      <button class="vote-btn" data-vote="${v.id}" data-feature="${f.id}"
+              data-active="${myVote === v.id}" title="${v.label}">
+        <span>${v.emoji}</span><span class="hidden sm:inline">${v.label}</span>
+      </button>
+    `).join('');
+
+    const signalPills = (() => {
+      if (agg.voters === 0) return '';
+      const sigLabels = {
+        'consensus-love': '✓ love',
+        'consensus-cut': '✂ cut',
+        'contested': '⚠ contested',
+        'quiet': '· quiet',
+        'mixed': '· mixed'
+      };
+      return `
+        <div class="agg-bar mt-3 pt-3" style="border-top: 1px dashed var(--color-border);">
+          <span class="agg-pill signal-${agg.signal === 'mixed' ? 'quiet' : agg.signal}">${sigLabels[agg.signal]}</span>
+          <span style="color: var(--color-text-mute);">${agg.voters} voter${agg.voters>1?'s':''}</span>
+          <span class="mono" style="color: var(--color-text-mute);">
+            💚${agg.counts.love} 👍${agg.counts.like} 🤷${agg.counts.maybe} ✂${agg.counts.cut}
+          </span>
+        </div>
+      `;
+    })();
+
+    const demoHtml = (typeof window.renderFeatureDemo === 'function')
+      ? window.renderFeatureDemo(f.id)
+      : '';
+
+    return `
+      <article class="feature-card p-5">
+        <div class="flex items-start justify-between gap-3 mb-2">
+          <h3 class="display text-lg font-semibold leading-tight flex items-start gap-2">
+            <span class="text-2xl flex-shrink-0">${f.emoji || '•'}</span>
+            <span>${f.title}</span>
+          </h3>
+        </div>
+        <div class="flex flex-wrap gap-1 mb-2">
+          ${renderChip(cat ? cat.label : f.category, 'category', cat ? cat.emoji : '')}
+          ${personaLabels.map(p => renderChip(p, 'persona')).join('')}
+          ${renderChip(sourceLabel, 'source')}
+          ${renderChip(noveltyLabel, 'novelty')}
+        </div>
+
+        <div class="demo-stage">${demoHtml}</div>
+
+        <details class="mb-2">
+          <summary class="text-xs font-semibold flex items-center gap-2" style="color: var(--color-text-mute);">
+            <span style="color: var(--color-accent);">▾</span> Description · Why · Risk
+          </summary>
+          <div class="mt-2 space-y-1.5 text-xs" style="color: var(--color-text-mute);">
+            <div>${f.description}</div>
+            <div><strong style="color: var(--color-text);">Why:</strong> ${f.why}</div>
+            <div><strong style="color: var(--color-text);">Risk:</strong> ${f.risk}</div>
+          </div>
+        </details>
+        ${protoLinks ? `<div class="mb-2 flex flex-wrap gap-1 items-center"><span class="text-xs mono" style="color: var(--color-text-mute);">also in:</span> ${protoLinks}</div>` : ''}
+        <div class="flex gap-1 flex-wrap">${voteButtons}</div>
+        ${signalPills}
+      </article>
+    `;
+  }
+
+  function renderGrid() {
+    const features = visibleFeatures();
+    const grid = document.getElementById('feature-grid');
+    grid.innerHTML = features.length
+      ? features.map(renderFeatureCard).join('')
+      : `<div class="col-span-full surface p-8 text-center" style="border: 1px dashed var(--color-border); border-radius: var(--radius-card);">
+           <div class="display text-xl mb-1">No features match these filters.</div>
+           <button class="btn btn-secondary mt-3 text-xs" onclick="document.getElementById('reset-filters').click()">Reset filters</button>
+         </div>`;
+    document.getElementById('count-display').textContent =
+      `${features.length} of ${window.FEATURES.length} features`;
+    bindVoteButtons();
+  }
+
+  function renderSummary() {
+    const myVotes = state.voter ? getVotes(state.voter) : {};
+    const myCount = Object.keys(myVotes).length;
+    const total = window.FEATURES.length;
+
+    let consensusLove = 0, consensusCut = 0, contested = 0;
+    window.FEATURES.forEach(f => {
+      const s = aggregateSignal(f.id).signal;
+      if (s === 'consensus-love') consensusLove++;
+      else if (s === 'consensus-cut') consensusCut++;
+      else if (s === 'contested') contested++;
+    });
+    const voters = listVoters();
+
+    const el = document.getElementById('summary');
+    el.innerHTML = `
+      <div><span style="color: var(--color-text-mute);">Catalog:</span> <b>${total}</b> features</div>
+      <div><span style="color: var(--color-text-mute);">My votes:</span> <b>${myCount}</b> / ${total}</div>
+      <div><span style="color: var(--color-text-mute);">Voters:</span> <b>${voters.length}</b></div>
+      <div class="mt-2 pt-2" style="border-top: 1px dashed var(--color-border);">
+        <div><span class="agg-pill signal-consensus-love">love</span> ${consensusLove} consensus</div>
+        <div><span class="agg-pill signal-consensus-cut">cut</span> ${consensusCut} consensus</div>
+        <div><span class="agg-pill signal-contested">contested</span> ${contested} features</div>
+      </div>
+    `;
+  }
+
+  // ─── BINDINGS ──────────────────────────────────────────────────
+  function bindVoteButtons() {
+    document.querySelectorAll('.vote-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (!state.voter.trim()) {
+          alert('Please enter your name in the top bar before voting.');
+          document.getElementById('voter-name').focus();
+          return;
+        }
+        const fId = btn.dataset.feature;
+        const vote = btn.dataset.vote;
+        const myVotes = getVotes(state.voter);
+        const next = myVotes[fId] === vote ? null : vote;
+        setVote(state.voter, fId, next);
+        renderGrid();
+        renderSummary();
+      });
+    });
+  }
+
+  function bindFilters() {
+    document.body.addEventListener('click', (e) => {
+      const chip = e.target.closest('.filter-chip');
+      if (!chip) return;
+      const group = chip.dataset.filterGroup;
+      const value = chip.dataset.filterValue;
+      if (state.filters[group].has(value)) state.filters[group].delete(value);
+      else state.filters[group].add(value);
+      renderFilterChips();
+      renderGrid();
+    });
+    document.getElementById('reset-filters').addEventListener('click', () => {
+      Object.keys(state.filters).forEach(k => state.filters[k].clear());
+      renderFilterChips();
+      renderGrid();
+    });
+  }
+
+  function bindThemeToggle() {
+    document.querySelectorAll('[data-theme-toggle]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const theme = btn.dataset.themeToggle;
+        document.body.dataset.theme = theme;
+        localStorage.setItem('tcf_gallery_theme', theme);
+        highlightActiveTheme();
+      });
+    });
+  }
+
+  function highlightActiveTheme() {
+    const cur = document.body.dataset.theme || '';
+    document.querySelectorAll('[data-theme-toggle]').forEach(b => {
+      const active = b.dataset.themeToggle === cur;
+      b.className = active ? 'btn btn-primary' : 'btn btn-secondary';
+      b.style.padding = '0.3rem 0.6rem';
+      b.style.fontSize = '0.75rem';
+    });
+  }
+
+  function bindVoterName() {
+    const inp = document.getElementById('voter-name');
+    inp.value = state.voter;
+    inp.addEventListener('input', () => {
+      state.voter = inp.value;
+      localStorage.setItem('tcf_current_voter', state.voter);
+      renderGrid();
+      renderSummary();
+    });
+  }
+
+  function bindExportImport() {
+    document.getElementById('export-btn').addEventListener('click', () => {
+      const data = {
+        voter: state.voter,
+        exported_at: new Date().toISOString(),
+        votes: getVotes(state.voter),
+        all_voters_aggregate: window.FEATURES.map(f => {
+          const a = aggregateSignal(f.id);
+          return { id: f.id, signal: a.signal, counts: a.counts, voters: a.voters };
+        })
+      };
+      const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      const slug = voterSlug(state.voter) || 'anonymous';
+      a.href = url;
+      a.download = `tcf-votes-${slug}-${Date.now()}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+
+    document.getElementById('import-input').addEventListener('change', (e) => {
+      const file = e.target.files[0]; if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        try {
+          const data = JSON.parse(ev.target.result);
+          if (!data.voter || !data.votes) throw new Error('Invalid file shape');
+          const voterToImport = data.voter.trim();
+          const slug = voterSlug(voterToImport);
+          if (!slug) throw new Error('Empty voter name');
+          if (!confirm(`Import ${Object.keys(data.votes).length} votes for voter "${voterToImport}"? Existing votes for that voter will be replaced.`)) return;
+          localStorage.setItem(voterKey(voterToImport), JSON.stringify(data.votes));
+          alert(`Imported. Switch to voter "${voterToImport}" in the name field to view their votes.`);
+          renderGrid();
+          renderSummary();
+        } catch (err) {
+          alert('Import failed: ' + err.message);
+        }
+      };
+      reader.readAsText(file);
+    });
+  }
+
+  // ─── INIT ──────────────────────────────────────────────────────
+  function init() {
+    document.body.dataset.theme = localStorage.getItem('tcf_gallery_theme') || '';
+    highlightActiveTheme();
+    renderFilterChips();
+    bindFilters();
+    bindThemeToggle();
+    bindVoterName();
+    bindExportImport();
+    renderGrid();
+    renderSummary();
+  }
+
+  init();
+})();
+</script>
+
+</body>
+</html>

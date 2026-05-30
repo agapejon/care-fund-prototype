@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>The Care Fund — Browse Kenyan CBOs and back what you love</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <script src="../shared/partner-data.js"></script>
+  <style>
+    body { font-family: 'DM Sans', system-ui, sans-serif; background: #FFFAF3; color: #1F1B16; }
+    .display { font-family: 'Instrument Serif', Georgia, serif; }
+    .tc-green { color: #14532D; }
+    .bg-tc-green { background: #14532D; }
+    .bg-tc-green-hover:hover { background: #052E16; }
+    .bg-tc-lime { background: #BEF264; }
+    .bg-tc-coral { background: #FB923C; }
+    .bg-tc-rose { background: #FCA5A5; }
+    .bg-tc-sky { background: #BAE6FD; }
+    .bg-tc-cream { background: #FFFAF3; }
+    .bg-tc-butter { background: #FEF3C7; }
+    .card-grad-1 { background: linear-gradient(135deg, #BEF264 0%, #14532D 100%); }
+    .card-grad-2 { background: linear-gradient(135deg, #FB923C 0%, #9A3412 100%); }
+    .card-grad-3 { background: linear-gradient(135deg, #FCA5A5 0%, #7F1D1D 100%); }
+    .card-grad-4 { background: linear-gradient(135deg, #BAE6FD 0%, #075985 100%); }
+    .card-grad-5 { background: linear-gradient(135deg, #FEF3C7 0%, #92400E 100%); }
+    .card-grad-6 { background: linear-gradient(135deg, #DDD6FE 0%, #4C1D95 100%); }
+    .card-grad-7 { background: linear-gradient(135deg, #99F6E4 0%, #134E4A 100%); }
+    .chip { transition: all 0.15s; }
+    .card-photo { position: relative; overflow: hidden; }
+    .card-photo img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.5s; }
+    .card-photo:hover img { transform: scale(1.05); }
+    .card-photo::after {
+      content: ''; position: absolute; inset: 0; pointer-events: none;
+      background: linear-gradient(180deg, rgba(0,0,0,0.05) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 60%, rgba(0,0,0,0.45) 100%);
+    }
+    .hero-photo { position: relative; overflow: hidden; border-radius: 1.5rem; }
+    .hero-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  </style>
+</head>
+<body>
+
+<!-- Nav -->
+<nav class="bg-tc-cream border-b border-stone-200 sticky top-0 z-30">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    <div class="flex items-center gap-3">
+      <span class="display text-2xl font-semibold italic">The Care Fund</span>
+      <span class="text-xs text-stone-500 hidden md:inline">thecare.fund</span>
+    </div>
+    <div class="text-sm flex items-center gap-6">
+      <a href="#browse" class="hover:underline">Browse</a>
+      <a href="#how" class="hover:underline">How it works</a>
+      <a href="institutional.html" class="text-stone-500 hover:text-stone-900">For funders →</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="border-b border-stone-200">
+  <div class="max-w-7xl mx-auto px-6 pt-16 pb-12 grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
+    <div class="md:col-span-7">
+      <h1 class="display text-6xl md:text-7xl font-semibold leading-[1.0] mb-6">
+        Find a Kenyan organization <span class="italic">you actually believe in.</span>
+      </h1>
+      <p class="text-xl text-stone-700 mb-8 max-w-2xl leading-relaxed">
+        Seven small CBOs across seven counties. Each one walked with by Weza. Browse the work, pick the one that speaks to you, send a few thousand bob a month.
+      </p>
+      <div class="flex flex-wrap items-center gap-3">
+        <a href="#browse" class="inline-flex items-center gap-2 bg-tc-green bg-tc-green-hover text-white font-semibold rounded-full px-7 py-3.5 transition">
+          Browse partners →
+        </a>
+        <span class="text-sm text-stone-500">· Mpesa-native · Pause by SMS · No password</span>
+      </div>
+    </div>
+    <div class="md:col-span-5">
+      <div class="hero-photo aspect-[4/5] shadow-2xl">
+        <img src="../shared/photos/leader-women-under-tree.jpg" alt="Two women in conversation in a community-based organization program area" />
+      </div>
+    </div>
+  </div>
+  <div class="max-w-7xl mx-auto px-6 pb-12">
+    <!-- Live stats strip -->
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+      <div class="bg-tc-lime rounded-xl p-5">
+        <div class="display text-4xl">7</div>
+        <div class="text-sm text-stone-800 mt-1">verified partners</div>
+      </div>
+      <div class="bg-tc-coral rounded-xl p-5">
+        <div class="display text-4xl">2,987</div>
+        <div class="text-sm text-stone-800 mt-1">people in their care</div>
+      </div>
+      <div class="bg-tc-rose rounded-xl p-5">
+        <div class="display text-4xl">7</div>
+        <div class="text-sm text-stone-800 mt-1">counties across Kenya</div>
+      </div>
+      <div class="bg-tc-sky rounded-xl p-5">
+        <div class="display text-4xl">1,247</div>
+        <div class="text-sm text-stone-800 mt-1">Kenyans backing them</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- FILTERS + GRID -->
+<section id="browse" class="max-w-7xl mx-auto px-6 py-12">
+  <div class="flex flex-wrap items-baseline justify-between mb-6 gap-4">
+    <div>
+      <h2 class="display text-4xl font-semibold mb-1">Browse the partners</h2>
+      <div class="text-sm text-stone-600">Tap a card to learn more. Tap "Back this" to send Mpesa.</div>
+    </div>
+  </div>
+
+  <!-- Filter chips -->
+  <div class="flex flex-wrap gap-2 mb-8">
+    <button class="chip bg-tc-green text-white text-sm font-semibold rounded-full px-4 py-2">All partners</button>
+    <button class="chip bg-white border border-stone-300 text-sm rounded-full px-4 py-2 hover:border-stone-900">Child welfare</button>
+    <button class="chip bg-white border border-stone-300 text-sm rounded-full px-4 py-2 hover:border-stone-900">Girls' education</button>
+    <button class="chip bg-white border border-stone-300 text-sm rounded-full px-4 py-2 hover:border-stone-900">Early childhood</button>
+    <button class="chip bg-white border border-stone-300 text-sm rounded-full px-4 py-2 hover:border-stone-900">Livelihoods</button>
+    <span class="border-l border-stone-300 mx-2"></span>
+    <button class="chip bg-white border border-stone-300 text-sm rounded-full px-4 py-2 hover:border-stone-900">Nairobi</button>
+    <button class="chip bg-white border border-stone-300 text-sm rounded-full px-4 py-2 hover:border-stone-900">Coast</button>
+    <button class="chip bg-white border border-stone-300 text-sm rounded-full px-4 py-2 hover:border-stone-900">Rift Valley</button>
+    <button class="chip bg-white border border-stone-300 text-sm rounded-full px-4 py-2 hover:border-stone-900">+ 4 more</button>
+  </div>
+
+  <div id="partner-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how" class="bg-tc-butter border-y border-stone-200 py-20">
+  <div class="max-w-7xl mx-auto px-6">
+    <h2 class="display text-5xl font-semibold mb-12 text-center">Three things to know.</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-white rounded-2xl p-7 border border-stone-200">
+        <div class="text-5xl display mb-4">01</div>
+        <h3 class="text-xl font-semibold mb-3">Every CBO is Weza-verified.</h3>
+        <p class="text-stone-700 leading-relaxed">No anonymous listings, no foreign-led NGOs, no scams. Every partner went through Weza's capacity program before appearing on this site.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-7 border border-stone-200">
+        <div class="text-5xl display mb-4">02</div>
+        <h3 class="text-xl font-semibold mb-3">Mpesa. STK push. 30 seconds.</h3>
+        <p class="text-stone-700 leading-relaxed">No card details, no password, no portal. We text your phone, you confirm your PIN, you're done. Reply STOP anytime.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-7 border border-stone-200">
+        <div class="text-5xl display mb-4">03</div>
+        <h3 class="text-xl font-semibold mb-3">You'll hear what happened.</h3>
+        <p class="text-stone-700 leading-relaxed">Four weeks after your first gift, a photo, a quote, and a number. Real, specific, from the CBO leader. Not a newsletter.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GRADUATION SHOUTOUT -->
+<section class="max-w-6xl mx-auto px-6 py-20">
+  <div class="bg-tc-green text-white rounded-3xl overflow-hidden grid grid-cols-1 md:grid-cols-2">
+    <div class="aspect-[4/3] md:aspect-auto bg-stone-200 relative">
+      <img src="../shared/photos/cohort-outdoor-graduation.jpg" alt="A cohort of CBO leaders outside a community center" class="w-full h-full object-cover" />
+    </div>
+    <div class="p-10 md:p-12 flex flex-col justify-center">
+      <div class="text-xs uppercase tracking-widest text-emerald-200 mb-3">Featured: Mercy Heart Organization · Meru</div>
+      <h2 class="display text-4xl md:text-5xl font-semibold leading-tight mb-6">"Closure is not failure. It's the proof that it worked."</h2>
+      <p class="text-emerald-100 mb-7 text-lg leading-relaxed">
+        Mercy Heart spent 14 years rebuilding families in Meru. In 2025 they closed the residential home,
+        every child went back to family, and the team now mentors other CBOs through the same journey.
+      </p>
+      <a href="#" class="self-start bg-tc-lime text-tc-green font-semibold rounded-full px-6 py-3 hover:bg-white transition">
+        Read Mercy Heart's story →
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- DONATE -->
+<section id="donate" class="border-y border-stone-200 py-20 bg-white">
+  <div class="max-w-2xl mx-auto px-6">
+    <div class="text-center mb-8">
+      <div class="text-xs uppercase tracking-widest text-stone-500 mb-3">Quick donate</div>
+      <h3 class="display text-4xl font-semibold mb-2">Ready to back someone?</h3>
+      <p class="text-stone-600">Pick a partner from above, or back the whole portfolio.</p>
+    </div>
+
+    <div class="bg-tc-cream border border-stone-200 rounded-2xl p-8">
+      <div class="flex gap-2 mb-6">
+        <button class="flex-1 bg-tc-green text-white rounded-full py-3 font-semibold">Monthly</button>
+        <button class="flex-1 border border-stone-300 rounded-full py-3 font-medium hover:border-stone-900">One-time</button>
+      </div>
+      <div class="grid grid-cols-4 gap-2 mb-5">
+        <button class="border border-stone-300 rounded-full py-3 text-sm font-medium hover:border-stone-900">KES 500</button>
+        <button class="bg-tc-lime rounded-full py-3 text-sm font-semibold">KES 1,000</button>
+        <button class="border border-stone-300 rounded-full py-3 text-sm font-medium hover:border-stone-900">KES 2,500</button>
+        <button class="border border-stone-300 rounded-full py-3 text-sm font-medium hover:border-stone-900">Custom</button>
+      </div>
+      <div class="flex gap-2 mb-6">
+        <div class="bg-white rounded-full px-4 py-3 text-stone-600 text-sm border border-stone-200">+254</div>
+        <input class="flex-1 bg-white border border-stone-300 rounded-full px-4 py-3 text-stone-800" placeholder="Mpesa number" />
+      </div>
+      <button class="w-full bg-tc-green bg-tc-green-hover text-white font-semibold rounded-full py-4 transition">
+        Send Mpesa STK push →
+      </button>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-tc-green text-white py-10">
+  <div class="max-w-7xl mx-auto px-6 flex flex-wrap items-center justify-between gap-4 text-sm">
+    <div>
+      <div class="display text-2xl italic">The Care Fund</div>
+      <div class="text-emerald-200 text-xs mt-1">A Weza initiative · thecare.fund</div>
+    </div>
+    <div class="flex gap-6 text-emerald-100">
+      <a href="institutional.html" class="hover:text-white">For funders</a>
+      <a href="#" class="hover:text-white">About Weza</a>
+      <a href="#" class="hover:text-white">Public ledger</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const grid = document.getElementById('partner-grid');
+  const partners = window.PARTNER_DATA.partners.filter(p => p.weza_phase !== 'Peer Partner').slice(0, 7);
+  grid.innerHTML = partners.map((p, i) => {
+    const grad = p.display_as === 'graduated_proof_point';
+    return `
+      <article class="bg-white border border-stone-200 rounded-2xl overflow-hidden hover:shadow-lg hover:-translate-y-1 transition group">
+        <div class="card-photo aspect-[5/3] relative bg-stone-100">
+          <img src="../shared/${p.image}" alt="Scene from ${p.name} program area in ${p.county}" loading="lazy" />
+          <div class="absolute top-3 left-3 flex flex-wrap gap-1.5 z-10">
+            <span class="bg-white/95 text-stone-900 text-xs font-semibold rounded-full px-2.5 py-1 shadow-sm">${p.county}</span>
+            ${grad ? '<span class="bg-tc-lime text-tc-green text-xs font-semibold rounded-full px-2.5 py-1 shadow-sm">Graduated ✓</span>' : ''}
+          </div>
+          <div class="absolute bottom-3 right-3 bg-white/95 rounded-full px-3 py-1.5 shadow-sm z-10">
+            <span class="text-xs font-semibold">${(p.sectors[0] || '').replace(/'/g,'')}</span>
+          </div>
+        </div>
+        <div class="p-5">
+          <h3 class="font-bold text-lg leading-tight mb-1">${p.name}</h3>
+          <div class="text-xs text-stone-500 mb-3">Led by ${p.leader.name}</div>
+          <p class="display italic text-stone-700 mb-4 leading-snug">"${p.leader.quote}"</p>
+          <div class="flex items-baseline justify-between border-t border-stone-100 pt-4">
+            <div class="text-sm">
+              ${grad
+                ? '<span class="font-semibold text-emerald-700">Mentoring next CBOs</span>'
+                : '<span class="font-semibold">KES ' + (p.monthly_ask_kes/1000).toFixed(0) + 'K</span><span class="text-stone-500"> /mo needed</span>'}
+            </div>
+            <a href="#donate" class="bg-tc-green text-white text-sm font-semibold rounded-full px-4 py-2 group-hover:bg-tc-green-hover transition">${grad ? 'Read story' : 'Back this'}</a>
+          </div>
+        </div>
+      </article>
+    `;
+  }).join('');
+</script>
+
+</body>
+</html>

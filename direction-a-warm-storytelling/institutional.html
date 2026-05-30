@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>The Care Fund — A curated portfolio of community-led work in Kenya</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <script src="../shared/partner-data.js"></script>
+  <style>
+    :root {
+      --cream: #FBF7F1;
+      --terracotta: #A14535;
+      --forest: #2D3A2E;
+      --sand: #E8DFCF;
+    }
+    body { font-family: 'Inter', system-ui, sans-serif; background: var(--cream); color: var(--forest); }
+    .serif { font-family: 'Fraunces', Georgia, serif; }
+    .mono { font-family: 'JetBrains Mono', monospace; }
+    .tc-terracotta { color: var(--terracotta); }
+    .bg-tc-terracotta { background: var(--terracotta); }
+    .bg-tc-forest { background: var(--forest); }
+    .bg-tc-sand { background: var(--sand); }
+    .portrait-placeholder { background: linear-gradient(135deg, #C9A78C 0%, #5C3A24 100%); }
+    .photo-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .photo-frame { position: relative; overflow: hidden; background: #2D3A2E; }
+    .essay p { margin-bottom: 1.1rem; }
+  </style>
+</head>
+<body>
+
+<nav class="border-b border-stone-300/60 bg-cream/80 backdrop-blur sticky top-0 z-30">
+  <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+    <div class="flex items-baseline gap-2">
+      <span class="serif text-xl font-semibold">The Care Fund</span>
+      <span class="text-xs text-stone-500 hidden md:inline">· thecare.fund</span>
+    </div>
+    <div class="text-sm flex items-center gap-6">
+      <a href="#assurance" class="hover:underline">Assurance</a>
+      <a href="#portfolios" class="hover:underline">Portfolios</a>
+      <a href="#graduation" class="hover:underline">Graduation</a>
+      <a href="retail.html" class="text-stone-500 hover:text-stone-900">For Kenyan donors →</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="border-b border-stone-300/60">
+  <div class="max-w-6xl mx-auto px-6 pt-20 pb-16 grid grid-cols-1 md:grid-cols-12 gap-10">
+    <div class="md:col-span-8">
+      <div class="text-xs uppercase tracking-[0.2em] tc-terracotta mb-6">For funders, family offices, and DAFs</div>
+      <h1 class="serif text-5xl md:text-6xl font-semibold leading-[1.05] mb-7">
+        A curated portfolio of community-led organizations in Kenya. With assurance built in. Built to graduate.
+      </h1>
+      <p class="text-xl text-stone-700 leading-relaxed mb-3 max-w-3xl">
+        The Care Fund places capital with small Kenyan CBOs that have completed Weza's capacity-building program,
+        passed safeguarding audit, and committed to a graduation pathway.
+      </p>
+      <p class="text-xl text-stone-700 leading-relaxed mb-9 max-w-3xl">
+        You allocate once. We deliver verified outcomes, principal-ready reporting,
+        and (when it works) the closure of grant dependency.
+      </p>
+      <div class="flex flex-wrap items-center gap-3">
+        <a href="#diligence" class="inline-block bg-tc-forest hover:bg-stone-900 text-white font-semibold rounded-sm px-7 py-3.5 transition">
+          Download the diligence pack
+        </a>
+        <a href="#book" class="inline-block border border-stone-700 text-tc-forest font-semibold rounded-sm px-7 py-3.5 hover:bg-stone-100 transition">
+          Book a 30-minute portfolio review
+        </a>
+      </div>
+    </div>
+    <div class="md:col-span-4 flex flex-col gap-4 text-sm">
+      <div class="bg-tc-sand p-5 rounded-sm">
+        <div class="text-xs uppercase tracking-widest text-stone-500 mb-2">Allocation minimums</div>
+        <div class="serif text-2xl font-semibold">$25,000</div>
+        <div class="text-stone-600">Single grantee or pooled fund</div>
+      </div>
+      <div class="bg-tc-sand p-5 rounded-sm">
+        <div class="text-xs uppercase tracking-widest text-stone-500 mb-2">Reporting cadence</div>
+        <div class="serif text-2xl font-semibold">Quarterly + annual</div>
+        <div class="text-stone-600">Principal-ready PDF</div>
+      </div>
+      <div class="bg-tc-sand p-5 rounded-sm">
+        <div class="text-xs uppercase tracking-widest text-stone-500 mb-2">Tax structures</div>
+        <div class="serif text-2xl font-semibold">3 jurisdictions</div>
+        <div class="text-stone-600">KRA · 501(c)(3) fiscal host · Gift Aid</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ASSURANCE ESSAY 1 -->
+<section id="assurance" class="max-w-6xl mx-auto px-6 py-20 grid grid-cols-1 md:grid-cols-12 gap-12 border-b border-stone-300/60">
+  <div class="md:col-span-4">
+    <div class="text-xs uppercase tracking-[0.2em] tc-terracotta mb-3">01 · Capacity building</div>
+    <h2 class="serif text-4xl font-semibold leading-tight">Funding follows competence — not the other way around.</h2>
+  </div>
+  <div class="md:col-span-7 md:col-start-6 essay text-lg leading-relaxed text-stone-800">
+    <p>
+      Every CBO in this portfolio enters Weza's program at Phase 1: Learning &amp; Decision Making.
+      The leadership team works with our Programs office for nine months — clarifying theory of change,
+      sharpening governance, building M&amp;E systems they actually use.
+    </p>
+    <p>
+      Only after Phase 1 does an organization become eligible to receive funding through The Care Fund.
+      Phase 2 prepares for program transition. Phase 3 implements it. Some graduate. Some don't.
+      We've been honest about the ones that didn't.
+    </p>
+    <p>
+      Today, 4 of our 7 active partners are in active capacity-building with Weza staff embedded in their team.
+      The average partner engagement before they're listed publicly is 18 months.
+    </p>
+  </div>
+</section>
+
+<!-- ASSURANCE ESSAY 2 -->
+<section class="max-w-6xl mx-auto px-6 py-20 grid grid-cols-1 md:grid-cols-12 gap-12 border-b border-stone-300/60">
+  <div class="md:col-span-4">
+    <div class="text-xs uppercase tracking-[0.2em] tc-terracotta mb-3">02 · Impact assurance</div>
+    <h2 class="serif text-4xl font-semibold leading-tight">M&amp;E and safeguarding — verified, dated, and falsifiable.</h2>
+  </div>
+  <div class="md:col-span-7 md:col-start-6 essay text-lg leading-relaxed text-stone-800">
+    <p>
+      Each partner reports outcomes against a Weza-defined logframe — not their own self-graded one.
+      Reported numbers feed into a portfolio dashboard our M&amp;E lead, Dr. Phoebe Ouma, owns end-to-end.
+      Phoebe holds a PhD in Development Economics from the University of Nairobi and a master's from LSE.
+    </p>
+    <p>
+      Safeguarding is audited annually by an independent assessor. We publish each partner's last audit date.
+      If it's expired, you'll see that on the partner's page. We don't hide things that look bad — we surface them and explain.
+    </p>
+    <p>
+      In 2025, one partner failed its safeguarding audit. We paused disbursements, walked them through a corrective
+      plan, and re-audited eight months later. The full case is in the annual report.
+    </p>
+  </div>
+</section>
+
+<!-- ASSURANCE ESSAY 3 -->
+<section class="max-w-6xl mx-auto px-6 py-20 grid grid-cols-1 md:grid-cols-12 gap-12 border-b border-stone-300/60">
+  <div class="md:col-span-4">
+    <div class="text-xs uppercase tracking-[0.2em] tc-terracotta mb-3">03 · Storytelling</div>
+    <h2 class="serif text-4xl font-semibold leading-tight">Partner-voiced. First-person. No glossy nonsense.</h2>
+  </div>
+  <div class="md:col-span-7 md:col-start-6 essay text-lg leading-relaxed text-stone-800">
+    <p>
+      Every story you'll read on this site was written or approved by the CBO leader telling it.
+      Weza edits for clarity, not for emotional uplift. We do not paraphrase quotes. We do not stage photographs.
+      We do not publish images of children's faces without documented consent and a safeguarding review.
+    </p>
+    <p>
+      The result reads less like a charity brochure and more like a long-form Kenyan magazine.
+      That's intentional. Your principal will be reading these stories. We want them to be true.
+    </p>
+  </div>
+</section>
+
+<!-- PORTFOLIOS -->
+<section id="portfolios" class="bg-tc-sand py-20">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="serif text-4xl font-semibold mb-10">Two ways to allocate.</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="bg-white p-8 border border-stone-200 rounded-sm">
+        <div class="text-xs uppercase tracking-widest tc-terracotta mb-3">Pooled fund</div>
+        <h3 class="serif text-3xl font-semibold mb-4">Child Welfare Portfolio</h3>
+        <p class="text-stone-700 mb-6 leading-relaxed">
+          5 CBOs across Nairobi, Mombasa, Meru, Nakuru, and Kisii doing family-based child welfare work.
+          Targeting 30% graduation rate within 7 years.
+        </p>
+        <dl class="text-sm space-y-2 mb-7 border-t border-stone-200 pt-5">
+          <div class="flex justify-between"><dt class="text-stone-500">Partners</dt><dd class="font-medium">5</dd></div>
+          <div class="flex justify-between"><dt class="text-stone-500">2025 beneficiaries</dt><dd class="font-medium mono">2,478</dd></div>
+          <div class="flex justify-between"><dt class="text-stone-500">Annual budget</dt><dd class="font-medium mono">$112,400</dd></div>
+          <div class="flex justify-between"><dt class="text-stone-500">Min allocation</dt><dd class="font-medium mono">$25,000</dd></div>
+        </dl>
+        <a href="#" class="serif italic tc-terracotta hover:underline">Read the fund brief →</a>
+      </div>
+      <div class="bg-white p-8 border border-stone-200 rounded-sm">
+        <div class="text-xs uppercase tracking-widest tc-terracotta mb-3">Pooled fund</div>
+        <h3 class="serif text-3xl font-semibold mb-4">Adolescent Girls Fund</h3>
+        <p class="text-stone-700 mb-6 leading-relaxed">
+          3 CBOs working with adolescent girls — education retention, alternative rites of passage, livelihoods.
+          Weighted toward pastoralist and informal-settlement geographies.
+        </p>
+        <dl class="text-sm space-y-2 mb-7 border-t border-stone-200 pt-5">
+          <div class="flex justify-between"><dt class="text-stone-500">Partners</dt><dd class="font-medium">3</dd></div>
+          <div class="flex justify-between"><dt class="text-stone-500">2025 beneficiaries</dt><dd class="font-medium mono">395</dd></div>
+          <div class="flex justify-between"><dt class="text-stone-500">Annual budget</dt><dd class="font-medium mono">$45,900</dd></div>
+          <div class="flex justify-between"><dt class="text-stone-500">Min allocation</dt><dd class="font-medium mono">$25,000</dd></div>
+        </dl>
+        <a href="#" class="serif italic tc-terracotta hover:underline">Read the fund brief →</a>
+      </div>
+    </div>
+    <div class="mt-8 text-sm text-stone-600 italic max-w-2xl">
+      Or allocate directly to a single grantee. Partner list and individual diligence summaries below.
+    </div>
+  </div>
+</section>
+
+<!-- GRADUATION -->
+<section id="graduation" class="max-w-6xl mx-auto px-6 py-24">
+  <div class="grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
+    <div class="md:col-span-5">
+      <div class="photo-frame aspect-[4/5] rounded-sm shadow-xl">
+        <img src="../shared/photos/cohort-outdoor-graduation.jpg" alt="CBO leaders outside a community center after a Weza training cohort" />
+      </div>
+      <div class="text-xs text-stone-500 mt-3 italic">Peer-mentor cohort, end-of-program convening.</div>
+    </div>
+    <div class="md:col-span-7">
+      <div class="text-xs uppercase tracking-[0.2em] tc-terracotta mb-4">Graduation — our most unusual KPI</div>
+      <h2 class="serif text-5xl font-semibold leading-tight mb-6">"Closure is not failure. Closure is the proof that it worked."</h2>
+      <p class="text-lg text-stone-800 leading-relaxed mb-4">
+        In 2025, Mercy Heart Organization graduated from The Care Fund. The residential children's home in Meru
+        closed. Every child returned to family. 167 children reunified over 14 years of operations.
+      </p>
+      <p class="text-lg text-stone-800 leading-relaxed mb-7">
+        We don't measure success only by how many CBOs we support. We measure it by how many of them no longer need us.
+        Today: 1 of 8 (12.5%). Target: 30% of portfolio graduated within 7 years.
+      </p>
+      <div class="grid grid-cols-3 gap-4 mb-7">
+        <div class="border-l-2 border-stone-700 pl-4">
+          <div class="serif text-3xl font-semibold">12.5%</div>
+          <div class="text-xs uppercase tracking-widest text-stone-500 mt-1">Graduated today</div>
+        </div>
+        <div class="border-l-2 border-stone-300 pl-4">
+          <div class="serif text-3xl font-semibold text-stone-400">30%</div>
+          <div class="text-xs uppercase tracking-widest text-stone-500 mt-1">Target by 2033</div>
+        </div>
+        <div class="border-l-2 border-stone-300 pl-4">
+          <div class="serif text-3xl font-semibold text-stone-400">18mo</div>
+          <div class="text-xs uppercase tracking-widest text-stone-500 mt-1">Avg engagement</div>
+        </div>
+      </div>
+      <a href="#" class="serif italic tc-terracotta hover:underline">Read the Mercy Heart case study (PDF, 14pp) →</a>
+    </div>
+  </div>
+</section>
+
+<!-- PARTNERS -->
+<section class="bg-tc-forest py-20" style="color: var(--cream);">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="flex items-baseline justify-between mb-10">
+      <h2 class="serif text-4xl font-semibold">The current portfolio</h2>
+      <span class="text-sm" style="color: #D4B8A0;">7 active partners · 1 graduated · 1 peer partner</span>
+    </div>
+    <div id="institutional-partner-table" class="bg-cream rounded-sm overflow-hidden text-stone-800"></div>
+  </div>
+</section>
+
+<!-- DILIGENCE PACK -->
+<section id="diligence" class="max-w-3xl mx-auto px-6 py-20 text-center">
+  <h2 class="serif text-4xl font-semibold mb-5">Read before we talk.</h2>
+  <p class="text-lg text-stone-700 mb-8 max-w-2xl mx-auto">
+    The full diligence pack — fund structure, M&amp;E framework, safeguarding posture, audited financials, theory of change,
+    historical case studies — is open. No email gate, no lead form.
+  </p>
+  <div class="flex flex-wrap items-center justify-center gap-3">
+    <a href="#" class="bg-tc-forest hover:bg-stone-900 text-white font-semibold rounded-sm px-7 py-3.5 transition">
+      Download (PDF · 38 pages)
+    </a>
+    <a href="#book" class="border border-stone-700 text-tc-forest font-semibold rounded-sm px-7 py-3.5 hover:bg-stone-100 transition">
+      Or book a call first
+    </a>
+  </div>
+  <div class="mt-8 text-sm text-stone-500">
+    The Care Fund Q1 2026 sample quarterly report is also available — same page, no gate.
+  </div>
+</section>
+
+<footer class="bg-tc-forest text-cream py-10" style="color: var(--cream);">
+  <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8 text-sm">
+    <div>
+      <div class="serif text-xl font-semibold mb-1">The Care Fund</div>
+      <div class="text-stone-300">A Weza initiative · thecare.fund</div>
+    </div>
+    <div class="text-stone-300">
+      <div class="font-semibold text-cream mb-2">Team contact</div>
+      <div>Portfolio Manager: <span class="font-medium text-cream">Aisha Karanja</span></div>
+      <div>M&amp;E Lead: <span class="font-medium text-cream">Dr. Phoebe Ouma</span></div>
+      <div>Safeguarding: <span class="font-medium text-cream">Charity Chesang</span></div>
+    </div>
+    <div class="flex flex-wrap gap-x-6 gap-y-2 text-stone-300 md:justify-end items-start">
+      <a href="retail.html" class="hover:text-white">For Kenyan donors</a>
+      <a href="#" class="hover:text-white">About Weza</a>
+      <a href="#" class="hover:text-white">Annual report</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const rows = window.PARTNER_DATA.partners
+    .filter(p => p.weza_phase !== 'Peer Partner')
+    .map(p => {
+      const graduated = p.display_as === 'graduated_proof_point';
+      return `
+        <div class="grid grid-cols-12 gap-4 px-6 py-5 border-b border-stone-200 items-center">
+          <div class="col-span-12 md:col-span-4">
+            <div class="serif text-lg font-semibold leading-tight">${p.name}</div>
+            <div class="text-xs uppercase tracking-widest text-stone-500 mt-1">${p.county} · ${p.region}</div>
+          </div>
+          <div class="col-span-6 md:col-span-2 text-sm">
+            <div class="text-stone-500 text-xs uppercase tracking-widest mb-1">Phase</div>
+            <div class="${graduated ? 'text-emerald-700 font-semibold' : ''}">${p.weza_phase.replace(' — ', ' · ')}</div>
+          </div>
+          <div class="col-span-6 md:col-span-3 text-sm">
+            <div class="text-stone-500 text-xs uppercase tracking-widest mb-1">Headline outcome</div>
+            <div><span class="mono font-semibold">${p.impact_metric.value}</span> ${p.impact_metric.label.toLowerCase()}</div>
+          </div>
+          <div class="col-span-6 md:col-span-2 text-sm">
+            <div class="text-stone-500 text-xs uppercase tracking-widest mb-1">Annual</div>
+            <div class="mono">${graduated ? '—' : '$' + p.annual_budget_usd.toLocaleString()}</div>
+          </div>
+          <div class="col-span-6 md:col-span-1 text-right">
+            <a href="#" class="text-sm font-semibold tc-terracotta hover:underline">Brief →</a>
+          </div>
+        </div>
+      `;
+    }).join('');
+  document.getElementById('institutional-partner-table').innerHTML = rows;
+</script>
+
+</body>
+</html>
