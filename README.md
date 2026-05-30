@@ -17,7 +17,7 @@ The `.fund` TLD reinforces the second reading for funders without losing the fir
 
 Once GitHub Pages is enabled for this repository (Settings → Pages → Deploy from branch → `main` / root), the gallery serves at:
 
-> `https://<your-github-username>.github.io/the-care-fund/`
+> `https://agapejon.github.io/care-fund-prototype/`
 
 The site is fully static — Tailwind via CDN, Google Fonts, vanilla JS. No build step.
 
